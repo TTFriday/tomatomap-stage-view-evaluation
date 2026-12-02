@@ -1,0 +1,33 @@
+{
+ "schema": 2,
+ "weights": "last",
+ "group": "bbch_bucket",
+ "note": "AP50=bb.ap50（每类 IoU0.5 的 AP）；AP50_95=bb.ap（每类 0.50:0.95 均值）；support=该组带 GT 的实例数（nt_per_class，取不到则缺）。分组 mAP50 是对'该组有 GT 的类'取宏平均，跨分组比必须先固定类集合。",
+ "groups": {
+  "cam2_horizontal90|bbch_10_19": {
+   "AP50": {
+    "leaf": 0.8559,
+    "whole plant": 0.5859,
+    "axillary shoot": 0.4975
+   },
+   "AP50_95": {
+    "leaf": 0.6262,
+    "whole plant": 0.393,
+    "axillary shoot": 0.3483
+   },
+   "support": {
+    "leaf": 8497,
+    "whole plant": 1619,
+    "axillary shoot": 1
+   },
+   "gt_classes": [
+    "leaf",
+    "whole plant",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 3,
+   "mAP50": 0.6464,
+   "mAP50_95": 0.4558
+  }
+ }
+}

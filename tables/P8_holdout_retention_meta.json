@@ -1,0 +1,77 @@
+{
+ "seed": 20261202,
+ "n_resamples": 500,
+ "unit": "plant_matched_by_image_set",
+ "method": "paired_plant_percentile_bootstrap",
+ "arms": {
+  "stage_holdout": {
+   "n_plants": 63,
+   "n_image_sets": 1620,
+   "n_images_per_cam": 1620,
+   "codes": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+   ],
+   "valid_draws": {
+    "cam1_bottom45|AP50": 500,
+    "cam1_bottom45|AP50_95": 500,
+    "cam2_horizontal90|AP50": 500,
+    "cam2_horizontal90|AP50_95": 500,
+    "cam3_tilttop135|AP50": 500,
+    "cam3_tilttop135|AP50_95": 500,
+    "cam4_vertical180|AP50": 500,
+    "cam4_vertical180|AP50_95": 500
+   },
+   "point_AP50": {
+    "cam1_bottom45": 0.7840596752277866,
+    "cam2_horizontal90": 0.9185157983031205,
+    "cam3_tilttop135": 0.7523391518857044,
+    "cam4_vertical180": 0.5800637692747749
+   },
+   "point_AP50_95": {
+    "cam1_bottom45": 0.46569793361399814,
+    "cam2_horizontal90": 0.7345885332436428,
+    "cam3_tilttop135": 0.35144987217159274,
+    "cam4_vertical180": 0.290869542826531
+   }
+  },
+  "stage_holdout_rev": {
+   "n_plants": 43,
+   "n_image_sets": 1620,
+   "n_images_per_cam": 1620,
+   "codes": [
+    13,
+    14
+   ],
+   "valid_draws": {
+    "cam1_bottom45|AP50": 500,
+    "cam1_bottom45|AP50_95": 500,
+    "cam2_horizontal90|AP50": 500,
+    "cam2_horizontal90|AP50_95": 500,
+    "cam3_tilttop135|AP50": 500,
+    "cam3_tilttop135|AP50_95": 500,
+    "cam4_vertical180|AP50": 500,
+    "cam4_vertical180|AP50_95": 500
+   },
+   "point_AP50": {
+    "cam1_bottom45": 0.9023246856897056,
+    "cam2_horizontal90": 0.7208743751815292,
+    "cam3_tilttop135": 0.45532325487488684,
+    "cam4_vertical180": 0.1930459854337026
+   },
+   "point_AP50_95": {
+    "cam1_bottom45": 0.5265893274158664,
+    "cam2_horizontal90": 0.509603375111549,
+    "cam3_tilttop135": 0.19431639859249908,
+    "cam4_vertical180": 0.06417763582526986
+   }
+  }
+ }
+}

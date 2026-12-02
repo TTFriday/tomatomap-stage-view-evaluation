@@ -1,0 +1,421 @@
+protocol,camera,bucket,class,support,AP50,AP50_95,localisation_index_L
+random_img,cam1_bottom45,13-19,leaf,1499,0.910900,0.601300,0.339884
+random_img,cam1_bottom45,13-19,whole plant,227,0.994900,0.729300,0.266962
+random_img,cam1_bottom45,13-19,axillary shoot,8,0.023500,0.010700,0.544681
+random_img,cam1_bottom45,20-29,leaf,252,0.847800,0.512100,0.395966
+random_img,cam1_bottom45,20-29,whole plant,33,0.995000,0.801500,0.194472
+random_img,cam1_bottom45,20-29,axillary shoot,2,0.014600,0.009600,0.342466
+random_img,cam1_bottom45,51-59,leaf,878,0.783700,0.467900,0.402960
+random_img,cam1_bottom45,51-59,batch of flowers,2,0.495000,0.297000,0.400000
+random_img,cam1_bottom45,51-59,whole plant,127,0.994700,0.810000,0.185684
+random_img,cam1_bottom45,51-59,rispe,3,0.027900,0.018300,0.344086
+random_img,cam1_bottom45,51-59,axillary shoot,17,0.079800,0.033500,0.580201
+random_img,cam1_bottom45,60-69,leaf,1650,0.689300,0.388900,0.435804
+random_img,cam1_bottom45,60-69,batch of flowers,127,0.313900,0.155100,0.505894
+random_img,cam1_bottom45,60-69,batch of fruits,36,0.014500,0.006200,0.572414
+random_img,cam1_bottom45,60-69,whole plant,251,0.995000,0.863600,0.132060
+random_img,cam1_bottom45,60-69,rispe,135,0.356000,0.168700,0.526124
+random_img,cam1_bottom45,60-69,axillary shoot,20,0.039300,0.015100,0.615776
+random_img,cam1_bottom45,70-79,leaf,3504,0.631600,0.352000,0.442685
+random_img,cam1_bottom45,70-79,batch of flowers,182,0.204600,0.100000,0.511241
+random_img,cam1_bottom45,70-79,batch of fruits,377,0.436400,0.250300,0.426444
+random_img,cam1_bottom45,70-79,whole plant,690,0.994600,0.795000,0.200684
+random_img,cam1_bottom45,70-79,rispe,477,0.394900,0.227800,0.423145
+random_img,cam1_bottom45,70-79,axillary shoot,14,0.037800,0.015400,0.592593
+random_img,cam1_bottom45,80-89,leaf,1021,0.646100,0.344100,0.467420
+random_img,cam1_bottom45,80-89,batch of flowers,6,0.377100,0.325100,0.137894
+random_img,cam1_bottom45,80-89,batch of fruits,253,0.697600,0.424600,0.391342
+random_img,cam1_bottom45,80-89,whole plant,239,0.994600,0.728800,0.267243
+random_img,cam1_bottom45,80-89,rispe,253,0.683200,0.413800,0.394321
+random_img,cam2_horizontal90,13-19,leaf,1319,0.962400,0.781400,0.188071
+random_img,cam2_horizontal90,13-19,whole plant,217,0.995000,0.969200,0.025930
+random_img,cam2_horizontal90,13-19,axillary shoot,4,0.487600,0.141300,0.710213
+random_img,cam2_horizontal90,20-29,leaf,392,0.916600,0.721000,0.213397
+random_img,cam2_horizontal90,20-29,whole plant,41,0.995000,0.953100,0.042111
+random_img,cam2_horizontal90,20-29,rispe,1,0.995000,0.597000,0.400000
+random_img,cam2_horizontal90,20-29,shoot,2,0.358600,0.110300,0.692415
+random_img,cam2_horizontal90,51-59,leaf,1078,0.933200,0.747100,0.199421
+random_img,cam2_horizontal90,51-59,batch of flowers,7,0.518500,0.297600,0.426037
+random_img,cam2_horizontal90,51-59,whole plant,118,0.995000,0.978200,0.016884
+random_img,cam2_horizontal90,51-59,rispe,12,0.419000,0.214100,0.489021
+random_img,cam2_horizontal90,51-59,axillary shoot,7,0.286900,0.122600,0.572673
+random_img,cam2_horizontal90,51-59,shoot,2,0.077800,0.023700,0.695373
+random_img,cam2_horizontal90,60-69,leaf,2664,0.921400,0.704700,0.235186
+random_img,cam2_horizontal90,60-69,batch of flowers,279,0.778000,0.428900,0.448715
+random_img,cam2_horizontal90,60-69,whole plant,259,0.995000,0.955000,0.040201
+random_img,cam2_horizontal90,60-69,rispe,246,0.793300,0.480300,0.394554
+random_img,cam2_horizontal90,60-69,axillary shoot,29,0.266900,0.114600,0.570626
+random_img,cam2_horizontal90,60-69,shoot,21,0.298500,0.097000,0.675042
+random_img,cam2_horizontal90,70-79,leaf,6657,0.880100,0.660300,0.249744
+random_img,cam2_horizontal90,70-79,batch of flowers,524,0.642400,0.369600,0.424658
+random_img,cam2_horizontal90,70-79,batch of fruits,1017,0.797700,0.556100,0.302871
+random_img,cam2_horizontal90,70-79,whole plant,766,0.995000,0.924300,0.071055
+random_img,cam2_horizontal90,70-79,rispe,1279,0.746700,0.489600,0.344315
+random_img,cam2_horizontal90,70-79,axillary shoot,19,0.308700,0.140700,0.544218
+random_img,cam2_horizontal90,70-79,shoot,4,0.158200,0.064800,0.590392
+random_img,cam2_horizontal90,80-89,leaf,1414,0.880300,0.655600,0.255254
+random_img,cam2_horizontal90,80-89,batch of flowers,42,0.433000,0.247300,0.428868
+random_img,cam2_horizontal90,80-89,batch of fruits,481,0.898200,0.675100,0.248386
+random_img,cam2_horizontal90,80-89,whole plant,221,0.995000,0.927400,0.067940
+random_img,cam2_horizontal90,80-89,rispe,467,0.878100,0.645100,0.265346
+random_img,cam3_tilttop135,13-19,leaf,1259,0.826800,0.511500,0.381350
+random_img,cam3_tilttop135,13-19,batch of flowers,1,0.995000,0.597000,0.400000
+random_img,cam3_tilttop135,13-19,whole plant,236,0.991300,0.625300,0.369212
+random_img,cam3_tilttop135,13-19,rispe,1,0.029300,0.006400,0.781570
+random_img,cam3_tilttop135,20-29,leaf,265,0.824700,0.511500,0.379774
+random_img,cam3_tilttop135,20-29,whole plant,38,0.995000,0.786300,0.209749
+random_img,cam3_tilttop135,51-59,leaf,869,0.842600,0.539100,0.360195
+random_img,cam3_tilttop135,51-59,batch of flowers,10,0.147900,0.089500,0.394861
+random_img,cam3_tilttop135,51-59,whole plant,135,0.995000,0.779800,0.216281
+random_img,cam3_tilttop135,51-59,rispe,10,0.017700,0.010200,0.423729
+random_img,cam3_tilttop135,51-59,axillary shoot,4,0.012900,0.007200,0.441860
+random_img,cam3_tilttop135,60-69,leaf,1896,0.701700,0.420900,0.400171
+random_img,cam3_tilttop135,60-69,batch of flowers,222,0.480300,0.279300,0.418488
+random_img,cam3_tilttop135,60-69,batch of fruits,3,0.005500,0.002800,0.490909
+random_img,cam3_tilttop135,60-69,whole plant,266,0.994700,0.677900,0.318488
+random_img,cam3_tilttop135,60-69,rispe,211,0.453200,0.265100,0.415049
+random_img,cam3_tilttop135,60-69,axillary shoot,6,0.001300,0.000200,0.846154
+random_img,cam3_tilttop135,70-79,leaf,4362,0.666200,0.365500,0.451366
+random_img,cam3_tilttop135,70-79,batch of flowers,382,0.222300,0.106500,0.520918
+random_img,cam3_tilttop135,70-79,batch of fruits,590,0.472200,0.238400,0.495129
+random_img,cam3_tilttop135,70-79,whole plant,685,0.988200,0.578100,0.414997
+random_img,cam3_tilttop135,70-79,rispe,797,0.407700,0.208400,0.488840
+random_img,cam3_tilttop135,70-79,axillary shoot,3,0.003600,0.001800,0.500000
+random_img,cam3_tilttop135,80-89,leaf,1184,0.635200,0.324400,0.489295
+random_img,cam3_tilttop135,80-89,batch of flowers,31,0.157100,0.087800,0.441120
+random_img,cam3_tilttop135,80-89,batch of fruits,427,0.679500,0.372200,0.452244
+random_img,cam3_tilttop135,80-89,whole plant,246,0.987700,0.456000,0.538321
+random_img,cam3_tilttop135,80-89,rispe,430,0.658500,0.356900,0.458011
+random_img,cam4_vertical180,13-19,leaf,1599,0.506100,0.216400,0.572417
+random_img,cam4_vertical180,13-19,batch of flowers,2,0.082500,0.057800,0.299394
+random_img,cam4_vertical180,13-19,whole plant,257,0.402000,0.107100,0.733582
+random_img,cam4_vertical180,13-19,rispe,1,0.003900,0.001400,0.641026
+random_img,cam4_vertical180,20-29,leaf,180,0.607300,0.290200,0.522147
+random_img,cam4_vertical180,20-29,batch of flowers,3,0.007100,0.002100,0.704225
+random_img,cam4_vertical180,20-29,whole plant,28,0.945000,0.438100,0.536402
+random_img,cam4_vertical180,20-29,rispe,4,0.001600,0.000800,0.500000
+random_img,cam4_vertical180,51-59,leaf,721,0.638100,0.297400,0.533929
+random_img,cam4_vertical180,51-59,batch of flowers,20,0.027700,0.011700,0.577617
+random_img,cam4_vertical180,51-59,whole plant,128,0.980300,0.428500,0.562889
+random_img,cam4_vertical180,51-59,rispe,24,0.004200,0.002400,0.428571
+random_img,cam4_vertical180,60-69,leaf,1521,0.459200,0.194600,0.576220
+random_img,cam4_vertical180,60-69,batch of flowers,221,0.096900,0.032700,0.662539
+random_img,cam4_vertical180,60-69,batch of fruits,11,0.002000,0.000500,0.750000
+random_img,cam4_vertical180,60-69,whole plant,263,0.954700,0.513700,0.461925
+random_img,cam4_vertical180,60-69,rispe,217,0.078400,0.026800,0.658163
+random_img,cam4_vertical180,70-79,leaf,3205,0.329400,0.134000,0.593200
+random_img,cam4_vertical180,70-79,batch of flowers,209,0.010400,0.004500,0.567308
+random_img,cam4_vertical180,70-79,batch of fruits,334,0.124100,0.057800,0.534247
+random_img,cam4_vertical180,70-79,whole plant,745,0.930300,0.553500,0.405031
+random_img,cam4_vertical180,70-79,rispe,466,0.097800,0.044400,0.546012
+random_img,cam4_vertical180,80-89,leaf,817,0.314800,0.134600,0.572427
+random_img,cam4_vertical180,80-89,batch of flowers,9,0.001700,0.000500,0.705882
+random_img,cam4_vertical180,80-89,batch of fruits,279,0.463300,0.237000,0.488452
+random_img,cam4_vertical180,80-89,whole plant,246,0.890600,0.496300,0.442735
+random_img,cam4_vertical180,80-89,rispe,274,0.458100,0.243500,0.468457
+per_set,cam1_bottom45,13-19,leaf,1575,0.905800,0.590100,0.348532
+per_set,cam1_bottom45,13-19,whole plant,238,0.995000,0.748600,0.247638
+per_set,cam1_bottom45,13-19,axillary shoot,7,0.009500,0.005000,0.473684
+per_set,cam1_bottom45,20-29,leaf,287,0.776900,0.439900,0.433775
+per_set,cam1_bottom45,20-29,batch of flowers,1,0.047400,0.019000,0.599156
+per_set,cam1_bottom45,20-29,whole plant,40,0.995000,0.745500,0.250754
+per_set,cam1_bottom45,20-29,rispe,2,0.003700,0.000600,0.837838
+per_set,cam1_bottom45,51-59,leaf,815,0.810800,0.476700,0.412062
+per_set,cam1_bottom45,51-59,batch of flowers,1,0.995000,0.318400,0.680000
+per_set,cam1_bottom45,51-59,whole plant,121,0.994700,0.745100,0.250930
+per_set,cam1_bottom45,51-59,rispe,6,0.028400,0.005800,0.795775
+per_set,cam1_bottom45,51-59,axillary shoot,10,0.076600,0.052500,0.314621
+per_set,cam1_bottom45,60-69,leaf,1754,0.730500,0.405100,0.445448
+per_set,cam1_bottom45,60-69,batch of flowers,133,0.231500,0.107000,0.537797
+per_set,cam1_bottom45,60-69,batch of fruits,36,0.008600,0.003700,0.569767
+per_set,cam1_bottom45,60-69,whole plant,256,0.990200,0.768100,0.224298
+per_set,cam1_bottom45,60-69,rispe,149,0.290400,0.125900,0.566460
+per_set,cam1_bottom45,60-69,axillary shoot,24,0.036500,0.017600,0.517808
+per_set,cam1_bottom45,70-79,leaf,3736,0.675100,0.370900,0.450600
+per_set,cam1_bottom45,70-79,batch of flowers,171,0.247000,0.114000,0.538462
+per_set,cam1_bottom45,70-79,batch of fruits,411,0.427400,0.248100,0.419513
+per_set,cam1_bottom45,70-79,whole plant,714,0.992800,0.722300,0.272462
+per_set,cam1_bottom45,70-79,rispe,504,0.401800,0.227300,0.434296
+per_set,cam1_bottom45,70-79,axillary shoot,20,0.032800,0.009200,0.719512
+per_set,cam1_bottom45,80-89,leaf,1056,0.660700,0.354800,0.462994
+per_set,cam1_bottom45,80-89,batch of flowers,17,0.054100,0.026500,0.510166
+per_set,cam1_bottom45,80-89,batch of fruits,256,0.696100,0.446200,0.359000
+per_set,cam1_bottom45,80-89,whole plant,245,0.992700,0.691500,0.303415
+per_set,cam1_bottom45,80-89,rispe,260,0.639200,0.400400,0.373592
+per_set,cam2_horizontal90,13-19,leaf,1510,0.963500,0.790400,0.179657
+per_set,cam2_horizontal90,13-19,whole plant,238,0.995000,0.972600,0.022513
+per_set,cam2_horizontal90,20-29,leaf,411,0.920200,0.699600,0.239730
+per_set,cam2_horizontal90,20-29,whole plant,40,0.995000,0.967400,0.027739
+per_set,cam2_horizontal90,20-29,axillary shoot,3,0.045000,0.008500,0.811111
+per_set,cam2_horizontal90,20-29,shoot,3,0.608300,0.271600,0.553510
+per_set,cam2_horizontal90,51-59,leaf,1065,0.944200,0.765600,0.189155
+per_set,cam2_horizontal90,51-59,batch of flowers,10,0.541400,0.331900,0.386960
+per_set,cam2_horizontal90,51-59,whole plant,121,0.995000,0.975700,0.019397
+per_set,cam2_horizontal90,51-59,rispe,12,0.504000,0.288500,0.427579
+per_set,cam2_horizontal90,51-59,axillary shoot,8,0.645400,0.247800,0.616052
+per_set,cam2_horizontal90,51-59,shoot,3,0.394400,0.187000,0.525862
+per_set,cam2_horizontal90,60-69,leaf,2667,0.924000,0.718900,0.221970
+per_set,cam2_horizontal90,60-69,batch of flowers,276,0.835700,0.489600,0.414144
+per_set,cam2_horizontal90,60-69,batch of fruits,3,0.069000,0.028800,0.582609
+per_set,cam2_horizontal90,60-69,whole plant,258,0.995000,0.954400,0.040804
+per_set,cam2_horizontal90,60-69,rispe,247,0.797400,0.506500,0.364811
+per_set,cam2_horizontal90,60-69,axillary shoot,36,0.223200,0.091200,0.591398
+per_set,cam2_horizontal90,60-69,shoot,20,0.124500,0.040400,0.675502
+per_set,cam2_horizontal90,70-79,leaf,6296,0.883600,0.664100,0.248416
+per_set,cam2_horizontal90,70-79,batch of flowers,457,0.651100,0.363500,0.441714
+per_set,cam2_horizontal90,70-79,batch of fruits,910,0.795300,0.549200,0.309443
+per_set,cam2_horizontal90,70-79,whole plant,721,0.995000,0.930400,0.064925
+per_set,cam2_horizontal90,70-79,rispe,1121,0.743900,0.493400,0.336739
+per_set,cam2_horizontal90,70-79,axillary shoot,21,0.434100,0.182200,0.580281
+per_set,cam2_horizontal90,70-79,shoot,3,0.049400,0.012400,0.748988
+per_set,cam2_horizontal90,80-89,leaf,1681,0.870800,0.642100,0.262632
+per_set,cam2_horizontal90,80-89,batch of flowers,47,0.368200,0.203200,0.448126
+per_set,cam2_horizontal90,80-89,batch of fruits,530,0.893300,0.667700,0.252547
+per_set,cam2_horizontal90,80-89,whole plant,245,0.995000,0.922900,0.072462
+per_set,cam2_horizontal90,80-89,rispe,498,0.867900,0.631200,0.272727
+per_set,cam3_tilttop135,13-19,leaf,1281,0.849800,0.533200,0.372558
+per_set,cam3_tilttop135,13-19,batch of flowers,1,0.995000,0.497500,0.500000
+per_set,cam3_tilttop135,13-19,whole plant,237,0.980100,0.573100,0.415264
+per_set,cam3_tilttop135,13-19,rispe,1,0.047400,0.023700,0.500000
+per_set,cam3_tilttop135,20-29,leaf,271,0.854000,0.524300,0.386066
+per_set,cam3_tilttop135,20-29,batch of flowers,1,0.995000,0.298500,0.700000
+per_set,cam3_tilttop135,20-29,whole plant,40,0.995000,0.734400,0.261910
+per_set,cam3_tilttop135,20-29,rispe,1,0.497500,0.348300,0.299899
+per_set,cam3_tilttop135,51-59,leaf,793,0.849300,0.543900,0.359590
+per_set,cam3_tilttop135,51-59,batch of flowers,13,0.017600,0.008300,0.528409
+per_set,cam3_tilttop135,51-59,whole plant,121,0.995000,0.745100,0.251156
+per_set,cam3_tilttop135,51-59,rispe,13,0.003700,0.001000,0.729730
+per_set,cam3_tilttop135,51-59,axillary shoot,4,0.098300,0.036600,0.627670
+per_set,cam3_tilttop135,60-69,leaf,1896,0.752800,0.429500,0.429463
+per_set,cam3_tilttop135,60-69,batch of flowers,227,0.519600,0.299300,0.423980
+per_set,cam3_tilttop135,60-69,batch of fruits,5,0.000700,0.000200,0.714286
+per_set,cam3_tilttop135,60-69,whole plant,257,0.993400,0.667000,0.328569
+per_set,cam3_tilttop135,60-69,rispe,229,0.476500,0.265100,0.443652
+per_set,cam3_tilttop135,60-69,axillary shoot,4,0.005000,0.002400,0.520000
+per_set,cam3_tilttop135,60-69,shoot,1,0.199000,0.139300,0.300000
+per_set,cam3_tilttop135,70-79,leaf,4490,0.671900,0.359900,0.464355
+per_set,cam3_tilttop135,70-79,batch of flowers,399,0.189400,0.093800,0.504752
+per_set,cam3_tilttop135,70-79,batch of fruits,555,0.536600,0.277400,0.483041
+per_set,cam3_tilttop135,70-79,whole plant,715,0.990800,0.566500,0.428240
+per_set,cam3_tilttop135,70-79,rispe,856,0.400900,0.200900,0.498878
+per_set,cam3_tilttop135,70-79,axillary shoot,5,0.235400,0.179800,0.236194
+per_set,cam3_tilttop135,80-89,leaf,1195,0.611800,0.311200,0.491337
+per_set,cam3_tilttop135,80-89,batch of flowers,30,0.127100,0.058700,0.538159
+per_set,cam3_tilttop135,80-89,batch of fruits,418,0.626200,0.336600,0.462472
+per_set,cam3_tilttop135,80-89,whole plant,244,0.987400,0.464300,0.529775
+per_set,cam3_tilttop135,80-89,rispe,430,0.638700,0.343200,0.462659
+per_set,cam3_tilttop135,80-89,axillary shoot,4,0.003400,0.001400,0.588235
+per_set,cam4_vertical180,13-19,leaf,1486,0.550700,0.239600,0.564917
+per_set,cam4_vertical180,13-19,batch of flowers,2,0.009000,0.004500,0.500000
+per_set,cam4_vertical180,13-19,whole plant,238,0.565300,0.193400,0.657881
+per_set,cam4_vertical180,13-19,rispe,1,0.006700,0.002700,0.597015
+per_set,cam4_vertical180,20-29,leaf,233,0.585900,0.288300,0.507937
+per_set,cam4_vertical180,20-29,whole plant,40,0.952800,0.480800,0.495382
+per_set,cam4_vertical180,51-59,leaf,701,0.548500,0.249600,0.544941
+per_set,cam4_vertical180,51-59,batch of flowers,20,0.000200,0.000100,0.500000
+per_set,cam4_vertical180,51-59,whole plant,121,0.973800,0.422700,0.565927
+per_set,cam4_vertical180,51-59,rispe,22,0.000500,0.000100,0.800000
+per_set,cam4_vertical180,60-69,leaf,1595,0.418800,0.174700,0.582856
+per_set,cam4_vertical180,60-69,batch of flowers,231,0.051500,0.020200,0.607767
+per_set,cam4_vertical180,60-69,whole plant,257,0.939000,0.502900,0.464430
+per_set,cam4_vertical180,60-69,rispe,238,0.085000,0.038900,0.542353
+per_set,cam4_vertical180,70-79,leaf,3093,0.333100,0.131400,0.605524
+per_set,cam4_vertical180,70-79,batch of flowers,206,0.024300,0.013600,0.440329
+per_set,cam4_vertical180,70-79,batch of fruits,353,0.139000,0.057800,0.584173
+per_set,cam4_vertical180,70-79,whole plant,720,0.938000,0.574200,0.387846
+per_set,cam4_vertical180,70-79,rispe,483,0.094400,0.038500,0.592161
+per_set,cam4_vertical180,80-89,leaf,814,0.270100,0.116600,0.568308
+per_set,cam4_vertical180,80-89,batch of flowers,9,0.077600,0.035200,0.546392
+per_set,cam4_vertical180,80-89,batch of fruits,267,0.417600,0.227200,0.455939
+per_set,cam4_vertical180,80-89,whole plant,244,0.918900,0.498600,0.457395
+per_set,cam4_vertical180,80-89,rispe,260,0.421600,0.219200,0.480076
+per_plant,cam1_bottom45,13-19,leaf,3413,0.896400,0.569400,0.364793
+per_plant,cam1_bottom45,13-19,whole plant,504,0.995000,0.688100,0.308442
+per_plant,cam1_bottom45,13-19,rispe,1,0.003500,0.001400,0.600000
+per_plant,cam1_bottom45,13-19,axillary shoot,23,0.017000,0.005200,0.694118
+per_plant,cam1_bottom45,20-29,leaf,664,0.732700,0.412400,0.437150
+per_plant,cam1_bottom45,20-29,whole plant,84,0.995000,0.812900,0.183015
+per_plant,cam1_bottom45,51-59,leaf,1029,0.768000,0.444000,0.421875
+per_plant,cam1_bottom45,51-59,batch of flowers,3,0.385800,0.231500,0.399948
+per_plant,cam1_bottom45,51-59,whole plant,168,0.995000,0.808400,0.187538
+per_plant,cam1_bottom45,51-59,rispe,3,0.335700,0.268300,0.200775
+per_plant,cam1_bottom45,51-59,axillary shoot,8,0.075500,0.050500,0.331126
+per_plant,cam1_bottom45,60-69,leaf,2096,0.692100,0.388200,0.439098
+per_plant,cam1_bottom45,60-69,batch of flowers,66,0.376500,0.200000,0.468792
+per_plant,cam1_bottom45,60-69,batch of fruits,5,0.000400,0.000100,0.750000
+per_plant,cam1_bottom45,60-69,whole plant,360,0.995000,0.837400,0.158392
+per_plant,cam1_bottom45,60-69,rispe,67,0.242600,0.118100,0.513190
+per_plant,cam1_bottom45,60-69,axillary shoot,24,0.333500,0.216400,0.351124
+per_plant,cam1_bottom45,70-79,leaf,3708,0.546200,0.278500,0.490114
+per_plant,cam1_bottom45,70-79,batch of flowers,159,0.233200,0.116400,0.500858
+per_plant,cam1_bottom45,70-79,batch of fruits,401,0.324400,0.171500,0.471332
+per_plant,cam1_bottom45,70-79,whole plant,913,0.993100,0.746600,0.248213
+per_plant,cam1_bottom45,70-79,rispe,482,0.304400,0.154300,0.493101
+per_plant,cam1_bottom45,70-79,axillary shoot,14,0.020700,0.006200,0.700483
+per_plant,cam1_bottom45,80-89,leaf,904,0.473800,0.221500,0.532503
+per_plant,cam1_bottom45,80-89,batch of flowers,11,0.025000,0.014200,0.432000
+per_plant,cam1_bottom45,80-89,batch of fruits,309,0.627000,0.387300,0.382297
+per_plant,cam1_bottom45,80-89,whole plant,289,0.970200,0.646600,0.333539
+per_plant,cam1_bottom45,80-89,rispe,320,0.622100,0.373900,0.398971
+per_plant,cam2_horizontal90,13-19,leaf,3141,0.963600,0.796600,0.173308
+per_plant,cam2_horizontal90,13-19,whole plant,504,0.995000,0.969000,0.026131
+per_plant,cam2_horizontal90,13-19,rispe,1,0.995000,0.796000,0.200000
+per_plant,cam2_horizontal90,13-19,axillary shoot,2,0.165000,0.033700,0.795758
+per_plant,cam2_horizontal90,20-29,leaf,950,0.895700,0.684500,0.235793
+per_plant,cam2_horizontal90,20-29,batch of flowers,2,0.595000,0.456000,0.233613
+per_plant,cam2_horizontal90,20-29,whole plant,84,0.995000,0.980900,0.014171
+per_plant,cam2_horizontal90,20-29,rispe,6,0.447000,0.213500,0.522371
+per_plant,cam2_horizontal90,20-29,axillary shoot,54,0.056400,0.017200,0.695035
+per_plant,cam2_horizontal90,20-29,shoot,11,0.126200,0.033200,0.736926
+per_plant,cam2_horizontal90,51-59,leaf,1420,0.935500,0.746500,0.202031
+per_plant,cam2_horizontal90,51-59,batch of flowers,12,0.398300,0.243000,0.389907
+per_plant,cam2_horizontal90,51-59,whole plant,168,0.995000,0.965300,0.029849
+per_plant,cam2_horizontal90,51-59,rispe,10,0.122500,0.079600,0.350204
+per_plant,cam2_horizontal90,51-59,axillary shoot,9,0.249700,0.153700,0.384461
+per_plant,cam2_horizontal90,60-69,leaf,3467,0.912400,0.717200,0.213941
+per_plant,cam2_horizontal90,60-69,batch of flowers,173,0.762700,0.450300,0.409597
+per_plant,cam2_horizontal90,60-69,batch of fruits,10,0.045600,0.014600,0.679825
+per_plant,cam2_horizontal90,60-69,whole plant,360,0.995000,0.945000,0.050251
+per_plant,cam2_horizontal90,60-69,rispe,189,0.665900,0.388100,0.417180
+per_plant,cam2_horizontal90,60-69,axillary shoot,7,0.598200,0.290900,0.513708
+per_plant,cam2_horizontal90,60-69,shoot,10,0.379600,0.202000,0.467861
+per_plant,cam2_horizontal90,70-79,leaf,7216,0.830500,0.583300,0.297652
+per_plant,cam2_horizontal90,70-79,batch of flowers,574,0.494500,0.268300,0.457432
+per_plant,cam2_horizontal90,70-79,batch of fruits,1220,0.733500,0.481200,0.343967
+per_plant,cam2_horizontal90,70-79,whole plant,918,0.995000,0.912100,0.083317
+per_plant,cam2_horizontal90,70-79,rispe,1386,0.663300,0.420100,0.366652
+per_plant,cam2_horizontal90,70-79,axillary shoot,2,0.008800,0.002700,0.693182
+per_plant,cam2_horizontal90,80-89,leaf,1736,0.838600,0.581000,0.307179
+per_plant,cam2_horizontal90,80-89,batch of flowers,63,0.419900,0.215400,0.487021
+per_plant,cam2_horizontal90,80-89,batch of fruits,682,0.872300,0.655200,0.248882
+per_plant,cam2_horizontal90,80-89,whole plant,292,0.985000,0.891300,0.095127
+per_plant,cam2_horizontal90,80-89,rispe,677,0.836300,0.606500,0.274782
+per_plant,cam3_tilttop135,13-19,leaf,2693,0.822100,0.499500,0.392410
+per_plant,cam3_tilttop135,13-19,batch of flowers,1,0.995000,0.796000,0.200000
+per_plant,cam3_tilttop135,13-19,whole plant,504,0.976600,0.605400,0.380094
+per_plant,cam3_tilttop135,13-19,rispe,1,0.001900,0.001200,0.368421
+per_plant,cam3_tilttop135,13-19,axillary shoot,1,0.995000,0.298500,0.700000
+per_plant,cam3_tilttop135,20-29,leaf,593,0.851400,0.510500,0.400399
+per_plant,cam3_tilttop135,20-29,batch of flowers,10,0.095300,0.031400,0.670514
+per_plant,cam3_tilttop135,20-29,whole plant,84,0.994200,0.743200,0.252464
+per_plant,cam3_tilttop135,20-29,rispe,8,0.212600,0.128000,0.397930
+per_plant,cam3_tilttop135,51-59,leaf,1012,0.818000,0.479400,0.413936
+per_plant,cam3_tilttop135,51-59,batch of flowers,19,0.205800,0.098400,0.521866
+per_plant,cam3_tilttop135,51-59,whole plant,168,0.994500,0.640800,0.355656
+per_plant,cam3_tilttop135,51-59,rispe,21,0.009800,0.005000,0.489796
+per_plant,cam3_tilttop135,51-59,axillary shoot,19,0.070400,0.020700,0.705966
+per_plant,cam3_tilttop135,60-69,leaf,2408,0.687000,0.381600,0.444541
+per_plant,cam3_tilttop135,60-69,batch of flowers,167,0.313200,0.171600,0.452107
+per_plant,cam3_tilttop135,60-69,batch of fruits,6,0.000100,0.000000,1.000000
+per_plant,cam3_tilttop135,60-69,whole plant,360,0.991500,0.630400,0.364196
+per_plant,cam3_tilttop135,60-69,rispe,151,0.206500,0.101500,0.508475
+per_plant,cam3_tilttop135,60-69,shoot,1,0.165800,0.053900,0.674910
+per_plant,cam3_tilttop135,70-79,leaf,5526,0.499600,0.240900,0.517814
+per_plant,cam3_tilttop135,70-79,batch of flowers,320,0.079900,0.037200,0.534418
+per_plant,cam3_tilttop135,70-79,batch of fruits,696,0.397700,0.193300,0.513955
+per_plant,cam3_tilttop135,70-79,whole plant,910,0.975400,0.462300,0.526041
+per_plant,cam3_tilttop135,70-79,rispe,930,0.262400,0.120800,0.539634
+per_plant,cam3_tilttop135,80-89,leaf,1252,0.541000,0.248100,0.541405
+per_plant,cam3_tilttop135,80-89,batch of flowers,30,0.023200,0.011400,0.508621
+per_plant,cam3_tilttop135,80-89,batch of fruits,518,0.673800,0.338600,0.497477
+per_plant,cam3_tilttop135,80-89,whole plant,289,0.905100,0.368200,0.593194
+per_plant,cam3_tilttop135,80-89,rispe,523,0.616400,0.316200,0.487021
+per_plant,cam4_vertical180,13-19,leaf,3149,0.454500,0.171200,0.623322
+per_plant,cam4_vertical180,13-19,batch of flowers,5,0.028900,0.007900,0.726644
+per_plant,cam4_vertical180,13-19,whole plant,502,0.614400,0.224400,0.634766
+per_plant,cam4_vertical180,13-19,rispe,4,0.000900,0.000200,0.777778
+per_plant,cam4_vertical180,20-29,leaf,616,0.505700,0.206800,0.591062
+per_plant,cam4_vertical180,20-29,batch of flowers,14,0.019100,0.011000,0.424084
+per_plant,cam4_vertical180,20-29,whole plant,84,0.992500,0.466200,0.530277
+per_plant,cam4_vertical180,20-29,rispe,15,0.000500,0.000200,0.600000
+per_plant,cam4_vertical180,51-59,leaf,837,0.500800,0.208000,0.584665
+per_plant,cam4_vertical180,51-59,batch of flowers,9,0.006300,0.003200,0.492063
+per_plant,cam4_vertical180,51-59,whole plant,168,0.978200,0.558300,0.429258
+per_plant,cam4_vertical180,51-59,rispe,13,0.000500,0.000200,0.600000
+per_plant,cam4_vertical180,60-69,leaf,1633,0.378400,0.147100,0.611258
+per_plant,cam4_vertical180,60-69,batch of flowers,91,0.057900,0.024500,0.576857
+per_plant,cam4_vertical180,60-69,batch of fruits,9,0.004600,0.001300,0.717391
+per_plant,cam4_vertical180,60-69,whole plant,360,0.971100,0.581600,0.401092
+per_plant,cam4_vertical180,60-69,rispe,97,0.021000,0.010000,0.523810
+per_plant,cam4_vertical180,70-79,leaf,3215,0.230000,0.087400,0.620000
+per_plant,cam4_vertical180,70-79,batch of flowers,91,0.001000,0.000400,0.600000
+per_plant,cam4_vertical180,70-79,batch of fruits,249,0.044200,0.018900,0.572398
+per_plant,cam4_vertical180,70-79,whole plant,916,0.922600,0.539700,0.415023
+per_plant,cam4_vertical180,70-79,rispe,336,0.035600,0.014700,0.587079
+per_plant,cam4_vertical180,80-89,leaf,923,0.308000,0.120500,0.608766
+per_plant,cam4_vertical180,80-89,batch of fruits,364,0.572000,0.333200,0.417483
+per_plant,cam4_vertical180,80-89,whole plant,288,0.854700,0.429800,0.497133
+per_plant,cam4_vertical180,80-89,rispe,347,0.560300,0.317700,0.432982
+stage_holdout,cam2_horizontal90,80-89,leaf,10488,0.842000,0.594200,0.294299
+stage_holdout,cam2_horizontal90,80-89,batch of flowers,228,0.212000,0.098400,0.535849
+stage_holdout,cam2_horizontal90,80-89,batch of fruits,3571,0.640200,0.404200,0.368635
+stage_holdout,cam2_horizontal90,80-89,whole plant,1629,0.995000,0.875000,0.120603
+stage_holdout,cam2_horizontal90,80-89,rispe,3424,0.660100,0.404800,0.386760
+stage_holdout,cam2_horizontal90,80-89,axillary shoot,16,0.105900,0.051800,0.510859
+stage_holdout_rev,cam2_horizontal90,13-19,leaf,8497,0.855900,0.626200,0.268372
+stage_holdout_rev,cam2_horizontal90,13-19,whole plant,1619,0.585900,0.393000,0.329237
+stage_holdout_rev,cam2_horizontal90,13-19,axillary shoot,1,0.497500,0.348300,0.299899
+temporal_fwd,cam2_horizontal90,70-79,leaf,5995,0.892600,0.692100,0.224625
+temporal_fwd,cam2_horizontal90,70-79,batch of flowers,248,0.391600,0.206800,0.471910
+temporal_fwd,cam2_horizontal90,70-79,batch of fruits,1559,0.875600,0.627700,0.283120
+temporal_fwd,cam2_horizontal90,70-79,whole plant,586,0.985000,0.818600,0.168934
+temporal_fwd,cam2_horizontal90,70-79,rispe,1471,0.799800,0.554900,0.306202
+temporal_fwd,cam2_horizontal90,70-79,axillary shoot,3,0.001700,0.000800,0.529412
+temporal_fwd,cam2_horizontal90,80-89,leaf,7399,0.849900,0.609800,0.282504
+temporal_fwd,cam2_horizontal90,80-89,batch of flowers,272,0.235000,0.112500,0.521277
+temporal_fwd,cam2_horizontal90,80-89,batch of fruits,3031,0.873200,0.626200,0.282868
+temporal_fwd,cam2_horizontal90,80-89,whole plant,1106,0.995000,0.873300,0.122312
+temporal_fwd,cam2_horizontal90,80-89,rispe,2828,0.835500,0.584800,0.300060
+temporal_rev,cam2_horizontal90,13-19,leaf,2390,0.902900,0.658800,0.270351
+temporal_rev,cam2_horizontal90,13-19,whole plant,240,0.995000,0.986900,0.008141
+temporal_rev,cam2_horizontal90,13-19,rispe,4,0.008700,0.003500,0.597701
+temporal_rev,cam2_horizontal90,13-19,axillary shoot,38,0.004200,0.000500,0.880952
+temporal_rev,cam2_horizontal90,20-29,leaf,1192,0.760600,0.500100,0.342493
+temporal_rev,cam2_horizontal90,20-29,batch of flowers,2,0.045000,0.013300,0.704444
+temporal_rev,cam2_horizontal90,20-29,whole plant,84,0.995000,0.954900,0.040302
+temporal_rev,cam2_horizontal90,20-29,rispe,1,0.090500,0.009000,0.900552
+temporal_rev,cam2_horizontal90,20-29,axillary shoot,75,0.000100,0.000000,1.000000
+temporal_rev,cam2_horizontal90,51-59,leaf,2376,0.780900,0.553600,0.291074
+temporal_rev,cam2_horizontal90,51-59,batch of flowers,87,0.271300,0.098300,0.637670
+temporal_rev,cam2_horizontal90,51-59,whole plant,168,0.995000,0.934900,0.060402
+temporal_rev,cam2_horizontal90,51-59,rispe,105,0.386000,0.148500,0.615285
+temporal_rev,cam2_horizontal90,51-59,axillary shoot,84,0.020500,0.005600,0.726829
+temporal_rev,cam2_horizontal90,60-69,leaf,7336,0.775200,0.531200,0.314757
+temporal_rev,cam2_horizontal90,60-69,batch of flowers,491,0.440300,0.172200,0.608903
+temporal_rev,cam2_horizontal90,60-69,whole plant,421,0.995000,0.897700,0.097789
+temporal_rev,cam2_horizontal90,60-69,rispe,516,0.445400,0.201800,0.546924
+temporal_rev,cam2_horizontal90,60-69,axillary shoot,401,0.036500,0.010300,0.717808
+temporal_rev,cam2_horizontal90,70-79,leaf,1298,0.771800,0.489700,0.365509
+temporal_rev,cam2_horizontal90,70-79,batch of flowers,106,0.562800,0.211700,0.623845
+temporal_rev,cam2_horizontal90,70-79,batch of fruits,36,0.059000,0.021600,0.633898
+temporal_rev,cam2_horizontal90,70-79,whole plant,60,0.995000,0.914600,0.080804
+temporal_rev,cam2_horizontal90,70-79,rispe,114,0.232500,0.092100,0.603871
+temporal_rev,cam2_horizontal90,70-79,axillary shoot,152,0.018500,0.005100,0.724324
+stage_strat,cam2_horizontal90,13-19,leaf,1039,0.942100,0.723800,0.231716
+stage_strat,cam2_horizontal90,13-19,whole plant,180,0.995000,0.951600,0.043618
+stage_strat,cam2_horizontal90,13-19,axillary shoot,3,0.009600,0.003800,0.604167
+stage_strat,cam2_horizontal90,51-59,leaf,1145,0.936000,0.737900,0.211645
+stage_strat,cam2_horizontal90,51-59,batch of flowers,13,0.367000,0.202100,0.449319
+stage_strat,cam2_horizontal90,51-59,whole plant,132,0.995000,0.972800,0.022312
+stage_strat,cam2_horizontal90,51-59,rispe,10,0.457200,0.256500,0.438976
+stage_strat,cam2_horizontal90,51-59,axillary shoot,1,0.497500,0.298500,0.400000
+stage_strat,cam2_horizontal90,60-69,leaf,3119,0.908700,0.697400,0.232530
+stage_strat,cam2_horizontal90,60-69,batch of flowers,527,0.800500,0.475100,0.406496
+stage_strat,cam2_horizontal90,60-69,batch of fruits,1,0.002200,0.001300,0.409091
+stage_strat,cam2_horizontal90,60-69,whole plant,324,0.995000,0.964400,0.030754
+stage_strat,cam2_horizontal90,60-69,rispe,470,0.859900,0.550900,0.359344
+stage_strat,cam2_horizontal90,60-69,axillary shoot,53,0.381000,0.135100,0.645407
+stage_strat,cam2_horizontal90,60-69,shoot,12,0.105800,0.027600,0.739130
+stage_strat,cam2_horizontal90,70-79,leaf,8042,0.892100,0.680500,0.237193
+stage_strat,cam2_horizontal90,70-79,batch of flowers,966,0.618200,0.347200,0.438369
+stage_strat,cam2_horizontal90,70-79,batch of fruits,1389,0.805600,0.558400,0.306852
+stage_strat,cam2_horizontal90,70-79,whole plant,858,0.994200,0.893600,0.101187
+stage_strat,cam2_horizontal90,70-79,rispe,1817,0.749500,0.490900,0.345030
+stage_strat,cam2_horizontal90,70-79,axillary shoot,61,0.384600,0.136200,0.645866
+stage_strat,cam2_horizontal90,70-79,shoot,6,0.090000,0.024600,0.726667
+stage_strat,cam2_horizontal90,80-89,leaf,1844,0.893700,0.686300,0.232069
+stage_strat,cam2_horizontal90,80-89,batch of flowers,58,0.314500,0.156800,0.501431
+stage_strat,cam2_horizontal90,80-89,batch of fruits,702,0.899400,0.691400,0.231265
+stage_strat,cam2_horizontal90,80-89,whole plant,264,0.995000,0.882300,0.113266
+stage_strat,cam2_horizontal90,80-89,rispe,687,0.882800,0.661400,0.250793
+stage_strat,cam2_horizontal90,80-89,axillary shoot,6,0.089300,0.077700,0.129899

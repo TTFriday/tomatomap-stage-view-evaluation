@@ -50,8 +50,13 @@ initialization and respect the upstream model license. Example training/evaluati
 Paired evaluation requires trained runs for all selected arms and full planned
 epochs; early stopping uses validation. tm_dump_pred.py collects library statistics
 for later numerical analysis. This package includes matched per_set prediction
-archives for all four cameras and the stage/view interval results. Use each script's --help for actual CLI arguments.
-No images, labels, weights or historical per-run evaluation JSONs are bundled.
+archives for all four cameras, the held-out-stage arm archives for both directions
+and all four cameras, and the stage/view interval results. Use each script's --help
+for actual CLI arguments.
+No images, labels or weights are bundled. The per-run records that are bundled under
+work/tm_yolo/runs/ are exactly the bucket-level class-support and group-scalar
+evaluations needed to re-derive P1-P8; other historical per-run evaluation JSONs are
+not shipped.
 T3/T4/T5/T6 contain archived results; the selected script set does not rebuild the
 original whole-run table collection. T10/T12 can be rebuilt directly from archived
 numerical inputs; T11 needs upstream samples.json. New runs need not be bit-identical.
@@ -78,3 +83,36 @@ recomputes AP, and reports valid replicate counts without absent-class imputatio
 The reproductive windows contain 81 contributing plants in their union; the
 resampling population remains the same 100 primary test plants. These analyses
 write T16--T18 outputs under work/tm_yolo/tables; archived tables/ remain unchanged.
+
+SUPPORT-AWARE DECOMPOSITION, SCALAR FILL AND HELD-OUT DOMAIN ANALYSES (NO IMAGES)
+  python scripts/support_analysis.py
+  python scripts/holdout_domain_analysis.py
+  python scripts/make_figures.py
+All three locate the package root by looking for tables/T10_class_stage_matrix.csv
+above the script, so they run from any working directory inside a checkout. Set the
+TOMATOMAP_OUT_TABLES environment variable to write the P-tables to a scratch directory instead of
+tables/. make_figures.py needs matplotlib only and writes figs/ as vector PDF plus
+600 dpi PNG.
+support_analysis.py reads T10, T16, T17, T18, the split CSVs and the bundled
+work/tm_yolo/runs records. P1 decomposes each macro-average difference into shared
+class, entering class and exiting class terms; the residual column is an arithmetic
+check on the identity, typically at machine precision, and is not an uncertainty.
+P2 reconstructs what a subset score becomes when unannotated classes are filled with
+the group scalar, and absences are named rather than averaged away. P3 is the
+localisation index. P4-P6 describe arm populations, held-out and temporal arms, the
+second architecture and the retention gap.
+holdout_domain_analysis.py takes about ten minutes. It recomputes AP from the stored
+per-image arrays through tm_boot.ap7, the single AP routine used for every number in
+this release, and asserts the archived library agreement gate before using a dump.
+It resamples whole plants with 500 paired draws under seed 20261202 and reports
+valid-draw counts instead of imputing failed draws. The stage-matched contrast in P7
+compares two different training designs restricted to the same observed developmental
+codes; it is a descriptive cross-design comparison and not a paired test. Each held-out
+dump sidecar records its image list under ./work/tm_yolo/lists/, which
+scripts/tm_prepare.py regenerates from the archived split CSVs; the lists themselves
+are not shipped.
+support_analysis.py sums each class set in sorted order, so the residual column of P1 is a
+reproducible arithmetic check rather than a hash-seed artefact; the maximum residual in the
+archived run is 2.22e-16 over 384 contrasts. holdout_domain_analysis.py requires the
+recorded ultralytics version to be importable because it delegates average precision to
+the same routine that scored the runs; it opens no images and loads no weights.

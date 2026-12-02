@@ -1,0 +1,812 @@
+{
+ "schema": 2,
+ "weights": "last",
+ "group": "bbch_bucket",
+ "note": "AP50=bb.ap50（每类 IoU0.5 的 AP）；AP50_95=bb.ap（每类 0.50:0.95 均值）；support=该组带 GT 的实例数（nt_per_class，取不到则缺）。分组 mAP50 是对'该组有 GT 的类'取宏平均，跨分组比必须先固定类集合。",
+ "groups": {
+  "cam2_horizontal90|bbch_10_19": {
+   "AP50": {
+    "leaf": 0.9624,
+    "whole plant": 0.995,
+    "axillary shoot": 0.4876
+   },
+   "AP50_95": {
+    "leaf": 0.7814,
+    "whole plant": 0.9692,
+    "axillary shoot": 0.1413
+   },
+   "support": {
+    "leaf": 1319,
+    "whole plant": 217,
+    "axillary shoot": 4
+   },
+   "gt_classes": [
+    "leaf",
+    "whole plant",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 3,
+   "mAP50": 0.815,
+   "mAP50_95": 0.6306
+  },
+  "cam2_horizontal90|bbch_20_29": {
+   "AP50": {
+    "leaf": 0.9166,
+    "whole plant": 0.995,
+    "rispe": 0.995,
+    "shoot": 0.3586
+   },
+   "AP50_95": {
+    "leaf": 0.721,
+    "whole plant": 0.9531,
+    "rispe": 0.597,
+    "shoot": 0.1103
+   },
+   "support": {
+    "leaf": 392,
+    "whole plant": 41,
+    "rispe": 1,
+    "shoot": 2
+   },
+   "gt_classes": [
+    "leaf",
+    "whole plant",
+    "rispe",
+    "shoot"
+   ],
+   "n_class_with_gt": 4,
+   "mAP50": 0.8163,
+   "mAP50_95": 0.5954
+  },
+  "cam2_horizontal90|bbch_50_59": {
+   "AP50": {
+    "leaf": 0.9332,
+    "batch of flowers": 0.5185,
+    "whole plant": 0.995,
+    "rispe": 0.419,
+    "axillary shoot": 0.2869,
+    "shoot": 0.0778
+   },
+   "AP50_95": {
+    "leaf": 0.7471,
+    "batch of flowers": 0.2976,
+    "whole plant": 0.9782,
+    "rispe": 0.2141,
+    "axillary shoot": 0.1226,
+    "shoot": 0.0237
+   },
+   "support": {
+    "leaf": 1078,
+    "batch of flowers": 7,
+    "whole plant": 118,
+    "rispe": 12,
+    "axillary shoot": 7,
+    "shoot": 2
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "whole plant",
+    "rispe",
+    "axillary shoot",
+    "shoot"
+   ],
+   "n_class_with_gt": 6,
+   "mAP50": 0.5384,
+   "mAP50_95": 0.3972
+  },
+  "cam2_horizontal90|bbch_60_69": {
+   "AP50": {
+    "leaf": 0.9214,
+    "batch of flowers": 0.778,
+    "whole plant": 0.995,
+    "rispe": 0.7933,
+    "axillary shoot": 0.2669,
+    "shoot": 0.2985
+   },
+   "AP50_95": {
+    "leaf": 0.7047,
+    "batch of flowers": 0.4289,
+    "whole plant": 0.955,
+    "rispe": 0.4803,
+    "axillary shoot": 0.1146,
+    "shoot": 0.097
+   },
+   "support": {
+    "leaf": 2664,
+    "batch of flowers": 279,
+    "whole plant": 259,
+    "rispe": 246,
+    "axillary shoot": 29,
+    "shoot": 21
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "whole plant",
+    "rispe",
+    "axillary shoot",
+    "shoot"
+   ],
+   "n_class_with_gt": 6,
+   "mAP50": 0.6755,
+   "mAP50_95": 0.4634
+  },
+  "cam2_horizontal90|bbch_70_79": {
+   "AP50": {
+    "leaf": 0.8801,
+    "batch of flowers": 0.6424,
+    "batch of fruits": 0.7977,
+    "whole plant": 0.995,
+    "rispe": 0.7467,
+    "axillary shoot": 0.3087,
+    "shoot": 0.1582
+   },
+   "AP50_95": {
+    "leaf": 0.6603,
+    "batch of flowers": 0.3696,
+    "batch of fruits": 0.5561,
+    "whole plant": 0.9243,
+    "rispe": 0.4896,
+    "axillary shoot": 0.1407,
+    "shoot": 0.0648
+   },
+   "support": {
+    "leaf": 6657,
+    "batch of flowers": 524,
+    "batch of fruits": 1017,
+    "whole plant": 766,
+    "rispe": 1279,
+    "axillary shoot": 19,
+    "shoot": 4
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot",
+    "shoot"
+   ],
+   "n_class_with_gt": 7,
+   "mAP50": 0.647,
+   "mAP50_95": 0.4579
+  },
+  "cam2_horizontal90|bbch_80_89": {
+   "AP50": {
+    "leaf": 0.8803,
+    "batch of flowers": 0.433,
+    "batch of fruits": 0.8982,
+    "whole plant": 0.995,
+    "rispe": 0.8781
+   },
+   "AP50_95": {
+    "leaf": 0.6556,
+    "batch of flowers": 0.2473,
+    "batch of fruits": 0.6751,
+    "whole plant": 0.9274,
+    "rispe": 0.6451
+   },
+   "support": {
+    "leaf": 1414,
+    "batch of flowers": 42,
+    "batch of fruits": 481,
+    "whole plant": 221,
+    "rispe": 467
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe"
+   ],
+   "n_class_with_gt": 5,
+   "mAP50": 0.8169,
+   "mAP50_95": 0.6301
+  },
+  "cam1_bottom45|bbch_10_19": {
+   "AP50": {
+    "leaf": 0.9109,
+    "whole plant": 0.9949,
+    "axillary shoot": 0.0235
+   },
+   "AP50_95": {
+    "leaf": 0.6013,
+    "whole plant": 0.7293,
+    "axillary shoot": 0.0107
+   },
+   "support": {
+    "leaf": 1499,
+    "whole plant": 227,
+    "axillary shoot": 8
+   },
+   "gt_classes": [
+    "leaf",
+    "whole plant",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 3,
+   "mAP50": 0.6431,
+   "mAP50_95": 0.4471
+  },
+  "cam1_bottom45|bbch_20_29": {
+   "AP50": {
+    "leaf": 0.8478,
+    "whole plant": 0.995,
+    "axillary shoot": 0.0146
+   },
+   "AP50_95": {
+    "leaf": 0.5121,
+    "whole plant": 0.8015,
+    "axillary shoot": 0.0096
+   },
+   "support": {
+    "leaf": 252,
+    "whole plant": 33,
+    "axillary shoot": 2
+   },
+   "gt_classes": [
+    "leaf",
+    "whole plant",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 3,
+   "mAP50": 0.6191,
+   "mAP50_95": 0.4411
+  },
+  "cam1_bottom45|bbch_50_59": {
+   "AP50": {
+    "leaf": 0.7837,
+    "batch of flowers": 0.495,
+    "whole plant": 0.9947,
+    "rispe": 0.0279,
+    "axillary shoot": 0.0798
+   },
+   "AP50_95": {
+    "leaf": 0.4679,
+    "batch of flowers": 0.297,
+    "whole plant": 0.81,
+    "rispe": 0.0183,
+    "axillary shoot": 0.0335
+   },
+   "support": {
+    "leaf": 878,
+    "batch of flowers": 2,
+    "whole plant": 127,
+    "rispe": 3,
+    "axillary shoot": 17
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 5,
+   "mAP50": 0.4762,
+   "mAP50_95": 0.3253
+  },
+  "cam1_bottom45|bbch_60_69": {
+   "AP50": {
+    "leaf": 0.6893,
+    "batch of flowers": 0.3139,
+    "batch of fruits": 0.0145,
+    "whole plant": 0.995,
+    "rispe": 0.356,
+    "axillary shoot": 0.0393,
+    "shoot": 0.0
+   },
+   "AP50_95": {
+    "leaf": 0.3889,
+    "batch of flowers": 0.1551,
+    "batch of fruits": 0.0062,
+    "whole plant": 0.8636,
+    "rispe": 0.1687,
+    "axillary shoot": 0.0151,
+    "shoot": 0.0
+   },
+   "support": {
+    "leaf": 1650,
+    "batch of flowers": 127,
+    "batch of fruits": 36,
+    "whole plant": 251,
+    "rispe": 135,
+    "axillary shoot": 20,
+    "shoot": 2
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot",
+    "shoot"
+   ],
+   "n_class_with_gt": 7,
+   "mAP50": 0.344,
+   "mAP50_95": 0.2282
+  },
+  "cam1_bottom45|bbch_70_79": {
+   "AP50": {
+    "leaf": 0.6316,
+    "batch of flowers": 0.2046,
+    "batch of fruits": 0.4364,
+    "whole plant": 0.9946,
+    "rispe": 0.3949,
+    "axillary shoot": 0.0378
+   },
+   "AP50_95": {
+    "leaf": 0.352,
+    "batch of flowers": 0.1,
+    "batch of fruits": 0.2503,
+    "whole plant": 0.795,
+    "rispe": 0.2278,
+    "axillary shoot": 0.0154
+   },
+   "support": {
+    "leaf": 3504,
+    "batch of flowers": 182,
+    "batch of fruits": 377,
+    "whole plant": 690,
+    "rispe": 477,
+    "axillary shoot": 14
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 6,
+   "mAP50": 0.45,
+   "mAP50_95": 0.2901
+  },
+  "cam1_bottom45|bbch_80_89": {
+   "AP50": {
+    "leaf": 0.6461,
+    "batch of flowers": 0.3771,
+    "batch of fruits": 0.6976,
+    "whole plant": 0.9946,
+    "rispe": 0.6832
+   },
+   "AP50_95": {
+    "leaf": 0.3441,
+    "batch of flowers": 0.3251,
+    "batch of fruits": 0.4246,
+    "whole plant": 0.7288,
+    "rispe": 0.4138
+   },
+   "support": {
+    "leaf": 1021,
+    "batch of flowers": 6,
+    "batch of fruits": 253,
+    "whole plant": 239,
+    "rispe": 253
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe"
+   ],
+   "n_class_with_gt": 5,
+   "mAP50": 0.6797,
+   "mAP50_95": 0.4473
+  },
+  "cam3_tilttop135|bbch_10_19": {
+   "AP50": {
+    "leaf": 0.8268,
+    "batch of flowers": 0.995,
+    "whole plant": 0.9913,
+    "rispe": 0.0293
+   },
+   "AP50_95": {
+    "leaf": 0.5115,
+    "batch of flowers": 0.597,
+    "whole plant": 0.6253,
+    "rispe": 0.0064
+   },
+   "support": {
+    "leaf": 1259,
+    "batch of flowers": 1,
+    "whole plant": 236,
+    "rispe": 1
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "whole plant",
+    "rispe"
+   ],
+   "n_class_with_gt": 4,
+   "mAP50": 0.7106,
+   "mAP50_95": 0.4351
+  },
+  "cam3_tilttop135|bbch_20_29": {
+   "AP50": {
+    "leaf": 0.8247,
+    "batch of flowers": 0.0,
+    "whole plant": 0.995
+   },
+   "AP50_95": {
+    "leaf": 0.5115,
+    "batch of flowers": 0.0,
+    "whole plant": 0.7863
+   },
+   "support": {
+    "leaf": 265,
+    "batch of flowers": 1,
+    "whole plant": 38
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "whole plant"
+   ],
+   "n_class_with_gt": 3,
+   "mAP50": 0.6066,
+   "mAP50_95": 0.4326
+  },
+  "cam3_tilttop135|bbch_50_59": {
+   "AP50": {
+    "leaf": 0.8426,
+    "batch of flowers": 0.1479,
+    "whole plant": 0.995,
+    "rispe": 0.0177,
+    "axillary shoot": 0.0129
+   },
+   "AP50_95": {
+    "leaf": 0.5391,
+    "batch of flowers": 0.0895,
+    "whole plant": 0.7798,
+    "rispe": 0.0102,
+    "axillary shoot": 0.0072
+   },
+   "support": {
+    "leaf": 869,
+    "batch of flowers": 10,
+    "whole plant": 135,
+    "rispe": 10,
+    "axillary shoot": 4
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 5,
+   "mAP50": 0.4032,
+   "mAP50_95": 0.2852
+  },
+  "cam3_tilttop135|bbch_60_69": {
+   "AP50": {
+    "leaf": 0.7017,
+    "batch of flowers": 0.4803,
+    "batch of fruits": 0.0055,
+    "whole plant": 0.9947,
+    "rispe": 0.4532,
+    "axillary shoot": 0.0013
+   },
+   "AP50_95": {
+    "leaf": 0.4209,
+    "batch of flowers": 0.2793,
+    "batch of fruits": 0.0028,
+    "whole plant": 0.6779,
+    "rispe": 0.2651,
+    "axillary shoot": 0.0002
+   },
+   "support": {
+    "leaf": 1896,
+    "batch of flowers": 222,
+    "batch of fruits": 3,
+    "whole plant": 266,
+    "rispe": 211,
+    "axillary shoot": 6
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 6,
+   "mAP50": 0.4394,
+   "mAP50_95": 0.2744
+  },
+  "cam3_tilttop135|bbch_70_79": {
+   "AP50": {
+    "leaf": 0.6662,
+    "batch of flowers": 0.2223,
+    "batch of fruits": 0.4722,
+    "whole plant": 0.9882,
+    "rispe": 0.4077,
+    "axillary shoot": 0.0036
+   },
+   "AP50_95": {
+    "leaf": 0.3655,
+    "batch of flowers": 0.1065,
+    "batch of fruits": 0.2384,
+    "whole plant": 0.5781,
+    "rispe": 0.2084,
+    "axillary shoot": 0.0018
+   },
+   "support": {
+    "leaf": 4362,
+    "batch of flowers": 382,
+    "batch of fruits": 590,
+    "whole plant": 685,
+    "rispe": 797,
+    "axillary shoot": 3
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 6,
+   "mAP50": 0.46,
+   "mAP50_95": 0.2498
+  },
+  "cam3_tilttop135|bbch_80_89": {
+   "AP50": {
+    "leaf": 0.6352,
+    "batch of flowers": 0.1571,
+    "batch of fruits": 0.6795,
+    "whole plant": 0.9877,
+    "rispe": 0.6585,
+    "axillary shoot": 0.0
+   },
+   "AP50_95": {
+    "leaf": 0.3244,
+    "batch of flowers": 0.0878,
+    "batch of fruits": 0.3722,
+    "whole plant": 0.456,
+    "rispe": 0.3569,
+    "axillary shoot": 0.0
+   },
+   "support": {
+    "leaf": 1184,
+    "batch of flowers": 31,
+    "batch of fruits": 427,
+    "whole plant": 246,
+    "rispe": 430,
+    "axillary shoot": 1
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 6,
+   "mAP50": 0.5197,
+   "mAP50_95": 0.2662
+  },
+  "cam4_vertical180|bbch_10_19": {
+   "AP50": {
+    "leaf": 0.5061,
+    "batch of flowers": 0.0825,
+    "whole plant": 0.402,
+    "rispe": 0.0039
+   },
+   "AP50_95": {
+    "leaf": 0.2164,
+    "batch of flowers": 0.0578,
+    "whole plant": 0.1071,
+    "rispe": 0.0014
+   },
+   "support": {
+    "leaf": 1599,
+    "batch of flowers": 2,
+    "whole plant": 257,
+    "rispe": 1
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "whole plant",
+    "rispe"
+   ],
+   "n_class_with_gt": 4,
+   "mAP50": 0.2486,
+   "mAP50_95": 0.0957
+  },
+  "cam4_vertical180|bbch_20_29": {
+   "AP50": {
+    "leaf": 0.6073,
+    "batch of flowers": 0.0071,
+    "whole plant": 0.945,
+    "rispe": 0.0016,
+    "axillary shoot": 0.0
+   },
+   "AP50_95": {
+    "leaf": 0.2902,
+    "batch of flowers": 0.0021,
+    "whole plant": 0.4381,
+    "rispe": 0.0008,
+    "axillary shoot": 0.0
+   },
+   "support": {
+    "leaf": 180,
+    "batch of flowers": 3,
+    "whole plant": 28,
+    "rispe": 4,
+    "axillary shoot": 1
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 5,
+   "mAP50": 0.3122,
+   "mAP50_95": 0.1462
+  },
+  "cam4_vertical180|bbch_50_59": {
+   "AP50": {
+    "leaf": 0.6381,
+    "batch of flowers": 0.0277,
+    "whole plant": 0.9803,
+    "rispe": 0.0042,
+    "axillary shoot": 0.0
+   },
+   "AP50_95": {
+    "leaf": 0.2974,
+    "batch of flowers": 0.0117,
+    "whole plant": 0.4285,
+    "rispe": 0.0024,
+    "axillary shoot": 0.0
+   },
+   "support": {
+    "leaf": 721,
+    "batch of flowers": 20,
+    "whole plant": 128,
+    "rispe": 24,
+    "axillary shoot": 1
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 5,
+   "mAP50": 0.3301,
+   "mAP50_95": 0.148
+  },
+  "cam4_vertical180|bbch_60_69": {
+   "AP50": {
+    "leaf": 0.4592,
+    "batch of flowers": 0.0969,
+    "batch of fruits": 0.002,
+    "whole plant": 0.9547,
+    "rispe": 0.0784,
+    "axillary shoot": 0.0,
+    "shoot": 0.0
+   },
+   "AP50_95": {
+    "leaf": 0.1946,
+    "batch of flowers": 0.0327,
+    "batch of fruits": 0.0005,
+    "whole plant": 0.5137,
+    "rispe": 0.0268,
+    "axillary shoot": 0.0,
+    "shoot": 0.0
+   },
+   "support": {
+    "leaf": 1521,
+    "batch of flowers": 221,
+    "batch of fruits": 11,
+    "whole plant": 263,
+    "rispe": 217,
+    "axillary shoot": 4,
+    "shoot": 1
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot",
+    "shoot"
+   ],
+   "n_class_with_gt": 7,
+   "mAP50": 0.2273,
+   "mAP50_95": 0.1098
+  },
+  "cam4_vertical180|bbch_70_79": {
+   "AP50": {
+    "leaf": 0.3294,
+    "batch of flowers": 0.0104,
+    "batch of fruits": 0.1241,
+    "whole plant": 0.9303,
+    "rispe": 0.0978,
+    "axillary shoot": 0.0
+   },
+   "AP50_95": {
+    "leaf": 0.134,
+    "batch of flowers": 0.0045,
+    "batch of fruits": 0.0578,
+    "whole plant": 0.5535,
+    "rispe": 0.0444,
+    "axillary shoot": 0.0
+   },
+   "support": {
+    "leaf": 3205,
+    "batch of flowers": 209,
+    "batch of fruits": 334,
+    "whole plant": 745,
+    "rispe": 466,
+    "axillary shoot": 5
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 6,
+   "mAP50": 0.2487,
+   "mAP50_95": 0.1324
+  },
+  "cam4_vertical180|bbch_80_89": {
+   "AP50": {
+    "leaf": 0.3148,
+    "batch of flowers": 0.0017,
+    "batch of fruits": 0.4633,
+    "whole plant": 0.8906,
+    "rispe": 0.4581,
+    "axillary shoot": 0.0
+   },
+   "AP50_95": {
+    "leaf": 0.1346,
+    "batch of flowers": 0.0005,
+    "batch of fruits": 0.237,
+    "whole plant": 0.4963,
+    "rispe": 0.2435,
+    "axillary shoot": 0.0
+   },
+   "support": {
+    "leaf": 817,
+    "batch of flowers": 9,
+    "batch of fruits": 279,
+    "whole plant": 246,
+    "rispe": 274,
+    "axillary shoot": 2
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 6,
+   "mAP50": 0.3547,
+   "mAP50_95": 0.1853
+  }
+ }
+}

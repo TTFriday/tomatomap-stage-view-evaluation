@@ -1,0 +1,45 @@
+{
+ "schema": 2,
+ "weights": "last",
+ "group": "bbch_bucket",
+ "note": "AP50=bb.ap50（每类 IoU0.5 的 AP）；AP50_95=bb.ap（每类 0.50:0.95 均值）；support=该组带 GT 的实例数（nt_per_class，取不到则缺）。分组 mAP50 是对'该组有 GT 的类'取宏平均，跨分组比必须先固定类集合。",
+ "groups": {
+  "cam2_horizontal90|bbch_80_89": {
+   "AP50": {
+    "leaf": 0.842,
+    "batch of flowers": 0.212,
+    "batch of fruits": 0.6402,
+    "whole plant": 0.995,
+    "rispe": 0.6601,
+    "axillary shoot": 0.1059
+   },
+   "AP50_95": {
+    "leaf": 0.5942,
+    "batch of flowers": 0.0984,
+    "batch of fruits": 0.4042,
+    "whole plant": 0.875,
+    "rispe": 0.4048,
+    "axillary shoot": 0.0518
+   },
+   "support": {
+    "leaf": 10488,
+    "batch of flowers": 228,
+    "batch of fruits": 3571,
+    "whole plant": 1629,
+    "rispe": 3424,
+    "axillary shoot": 16
+   },
+   "gt_classes": [
+    "leaf",
+    "batch of flowers",
+    "batch of fruits",
+    "whole plant",
+    "rispe",
+    "axillary shoot"
+   ],
+   "n_class_with_gt": 6,
+   "mAP50": 0.5759,
+   "mAP50_95": 0.4048
+  }
+ }
+}

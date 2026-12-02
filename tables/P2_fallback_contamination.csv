@@ -1,0 +1,289 @@
+protocol,camera,bucket,reported_subset,subset_size,n_with_gt,n_without_gt,group_scalar_mAP50_95,naive_maps_mean,support_aware_mean,error,absent_classes_filled,n_class_with_gt_in_group
+random_img,cam1_bottom45,13-19,reproductive_organs,3,0,3,0.447100,0.447100,undefined,fabricated,rispe;batch of flowers;batch of fruits,3
+random_img,cam1_bottom45,13-19,all_seven_classes,7,3,4,0.447100,0.447100,0.447100,-0.000000,batch of flowers;batch of fruits;rispe;shoot,3
+random_img,cam1_bottom45,13-19,shoot_organs,2,1,1,0.447100,0.228900,0.010700,0.218200,shoot,3
+random_img,cam1_bottom45,13-19,leaf_and_whole_plant,2,2,0,0.447100,0.665300,0.665300,0.000000,,3
+random_img,cam1_bottom45,20-29,reproductive_organs,3,0,3,0.441100,0.441100,undefined,fabricated,rispe;batch of flowers;batch of fruits,3
+random_img,cam1_bottom45,20-29,all_seven_classes,7,3,4,0.441100,0.441086,0.441067,0.000019,batch of flowers;batch of fruits;rispe;shoot,3
+random_img,cam1_bottom45,20-29,shoot_organs,2,1,1,0.441100,0.225350,0.009600,0.215750,shoot,3
+random_img,cam1_bottom45,20-29,leaf_and_whole_plant,2,2,0,0.441100,0.656800,0.656800,0.000000,,3
+random_img,cam1_bottom45,51-59,reproductive_organs,3,2,1,0.325300,0.213533,0.157650,0.055883,batch of fruits,5
+random_img,cam1_bottom45,51-59,all_seven_classes,7,5,2,0.325300,0.325329,0.325340,-0.000011,batch of fruits;shoot,5
+random_img,cam1_bottom45,51-59,shoot_organs,2,1,1,0.325300,0.179400,0.033500,0.145900,shoot,5
+random_img,cam1_bottom45,51-59,leaf_and_whole_plant,2,2,0,0.325300,0.638950,0.638950,0.000000,,5
+random_img,cam1_bottom45,60-69,reproductive_organs,3,3,0,0.228200,0.110000,0.110000,0.000000,,7
+random_img,cam1_bottom45,60-69,all_seven_classes,7,7,0,0.228200,0.228229,0.228229,0.000000,,7
+random_img,cam1_bottom45,60-69,shoot_organs,2,2,0,0.228200,0.007550,0.007550,0.000000,,7
+random_img,cam1_bottom45,60-69,leaf_and_whole_plant,2,2,0,0.228200,0.626250,0.626250,0.000000,,7
+random_img,cam1_bottom45,70-79,reproductive_organs,3,3,0,0.290100,0.192700,0.192700,0.000000,,6
+random_img,cam1_bottom45,70-79,all_seven_classes,7,6,1,0.290100,0.290086,0.290083,0.000002,shoot,6
+random_img,cam1_bottom45,70-79,shoot_organs,2,1,1,0.290100,0.152750,0.015400,0.137350,shoot,6
+random_img,cam1_bottom45,70-79,leaf_and_whole_plant,2,2,0,0.290100,0.573500,0.573500,0.000000,,6
+random_img,cam1_bottom45,80-89,reproductive_organs,3,3,0,0.447300,0.387833,0.387833,0.000000,,5
+random_img,cam1_bottom45,80-89,all_seven_classes,7,5,2,0.447300,0.447286,0.447280,0.000006,axillary shoot;shoot,5
+random_img,cam1_bottom45,80-89,shoot_organs,2,0,2,0.447300,0.447300,undefined,fabricated,axillary shoot;shoot,5
+random_img,cam1_bottom45,80-89,leaf_and_whole_plant,2,2,0,0.447300,0.536450,0.536450,0.000000,,5
+random_img,cam2_horizontal90,13-19,reproductive_organs,3,0,3,0.630600,0.630600,undefined,fabricated,rispe;batch of flowers;batch of fruits,3
+random_img,cam2_horizontal90,13-19,all_seven_classes,7,3,4,0.630600,0.630614,0.630633,-0.000019,batch of flowers;batch of fruits;rispe;shoot,3
+random_img,cam2_horizontal90,13-19,shoot_organs,2,1,1,0.630600,0.385950,0.141300,0.244650,shoot,3
+random_img,cam2_horizontal90,13-19,leaf_and_whole_plant,2,2,0,0.630600,0.875300,0.875300,0.000000,,3
+random_img,cam2_horizontal90,20-29,reproductive_organs,3,1,2,0.595400,0.595933,0.597000,-0.001067,batch of flowers;batch of fruits,4
+random_img,cam2_horizontal90,20-29,all_seven_classes,7,4,3,0.595400,0.595371,0.595350,0.000021,batch of flowers;batch of fruits;axillary shoot,4
+random_img,cam2_horizontal90,20-29,shoot_organs,2,1,1,0.595400,0.352850,0.110300,0.242550,axillary shoot,4
+random_img,cam2_horizontal90,20-29,leaf_and_whole_plant,2,2,0,0.595400,0.837050,0.837050,0.000000,,4
+random_img,cam2_horizontal90,51-59,reproductive_organs,3,2,1,0.397200,0.302967,0.255850,0.047117,batch of fruits,6
+random_img,cam2_horizontal90,51-59,all_seven_classes,7,6,1,0.397200,0.397214,0.397217,-0.000002,batch of fruits,6
+random_img,cam2_horizontal90,51-59,shoot_organs,2,2,0,0.397200,0.073150,0.073150,0.000000,,6
+random_img,cam2_horizontal90,51-59,leaf_and_whole_plant,2,2,0,0.397200,0.862650,0.862650,0.000000,,6
+random_img,cam2_horizontal90,60-69,reproductive_organs,3,2,1,0.463400,0.457533,0.454600,0.002933,batch of fruits,6
+random_img,cam2_horizontal90,60-69,all_seven_classes,7,6,1,0.463400,0.463414,0.463417,-0.000002,batch of fruits,6
+random_img,cam2_horizontal90,60-69,shoot_organs,2,2,0,0.463400,0.105800,0.105800,0.000000,,6
+random_img,cam2_horizontal90,60-69,leaf_and_whole_plant,2,2,0,0.463400,0.829850,0.829850,0.000000,,6
+random_img,cam2_horizontal90,70-79,reproductive_organs,3,3,0,0.457900,0.471767,0.471767,0.000000,,7
+random_img,cam2_horizontal90,70-79,all_seven_classes,7,7,0,0.457900,0.457914,0.457914,0.000000,,7
+random_img,cam2_horizontal90,70-79,shoot_organs,2,2,0,0.457900,0.102750,0.102750,0.000000,,7
+random_img,cam2_horizontal90,70-79,leaf_and_whole_plant,2,2,0,0.457900,0.792300,0.792300,0.000000,,7
+random_img,cam2_horizontal90,80-89,reproductive_organs,3,3,0,0.630100,0.522500,0.522500,0.000000,,5
+random_img,cam2_horizontal90,80-89,all_seven_classes,7,5,2,0.630100,0.630100,0.630100,0.000000,axillary shoot;shoot,5
+random_img,cam2_horizontal90,80-89,shoot_organs,2,0,2,0.630100,0.630100,undefined,fabricated,axillary shoot;shoot,5
+random_img,cam2_horizontal90,80-89,leaf_and_whole_plant,2,2,0,0.630100,0.791500,0.791500,0.000000,,5
+random_img,cam3_tilttop135,13-19,reproductive_organs,3,2,1,0.435100,0.346167,0.301700,0.044467,batch of fruits,4
+random_img,cam3_tilttop135,13-19,all_seven_classes,7,4,3,0.435100,0.435071,0.435050,0.000021,batch of fruits;axillary shoot;shoot,4
+random_img,cam3_tilttop135,13-19,shoot_organs,2,0,2,0.435100,0.435100,undefined,fabricated,axillary shoot;shoot,4
+random_img,cam3_tilttop135,13-19,leaf_and_whole_plant,2,2,0,0.435100,0.568400,0.568400,0.000000,,4
+random_img,cam3_tilttop135,20-29,reproductive_organs,3,1,2,0.432600,0.288400,0.000000,0.288400,rispe;batch of fruits,3
+random_img,cam3_tilttop135,20-29,all_seven_classes,7,3,4,0.432600,0.432600,0.432600,-0.000000,batch of fruits;rispe;axillary shoot;shoot,3
+random_img,cam3_tilttop135,20-29,shoot_organs,2,0,2,0.432600,0.432600,undefined,fabricated,axillary shoot;shoot,3
+random_img,cam3_tilttop135,20-29,leaf_and_whole_plant,2,2,0,0.432600,0.648900,0.648900,0.000000,,3
+random_img,cam3_tilttop135,51-59,reproductive_organs,3,2,1,0.285200,0.128300,0.049850,0.078450,batch of fruits,5
+random_img,cam3_tilttop135,51-59,all_seven_classes,7,5,2,0.285200,0.285171,0.285160,0.000011,batch of fruits;shoot,5
+random_img,cam3_tilttop135,51-59,shoot_organs,2,1,1,0.285200,0.146200,0.007200,0.139000,shoot,5
+random_img,cam3_tilttop135,51-59,leaf_and_whole_plant,2,2,0,0.285200,0.659450,0.659450,0.000000,,5
+random_img,cam3_tilttop135,60-69,reproductive_organs,3,3,0,0.274400,0.182400,0.182400,0.000000,,6
+random_img,cam3_tilttop135,60-69,all_seven_classes,7,6,1,0.274400,0.274371,0.274367,0.000005,shoot,6
+random_img,cam3_tilttop135,60-69,shoot_organs,2,1,1,0.274400,0.137300,0.000200,0.137100,shoot,6
+random_img,cam3_tilttop135,60-69,leaf_and_whole_plant,2,2,0,0.274400,0.549400,0.549400,0.000000,,6
+random_img,cam3_tilttop135,70-79,reproductive_organs,3,3,0,0.249800,0.184433,0.184433,0.000000,,6
+random_img,cam3_tilttop135,70-79,all_seven_classes,7,6,1,0.249800,0.249786,0.249783,0.000002,shoot,6
+random_img,cam3_tilttop135,70-79,shoot_organs,2,1,1,0.249800,0.125800,0.001800,0.124000,shoot,6
+random_img,cam3_tilttop135,70-79,leaf_and_whole_plant,2,2,0,0.249800,0.471800,0.471800,0.000000,,6
+random_img,cam3_tilttop135,80-89,reproductive_organs,3,3,0,0.266200,0.272300,0.272300,0.000000,,6
+random_img,cam3_tilttop135,80-89,all_seven_classes,7,6,1,0.266200,0.266214,0.266217,-0.000002,shoot,6
+random_img,cam3_tilttop135,80-89,shoot_organs,2,1,1,0.266200,0.133100,0.000000,0.133100,shoot,6
+random_img,cam3_tilttop135,80-89,leaf_and_whole_plant,2,2,0,0.266200,0.390200,0.390200,0.000000,,6
+random_img,cam4_vertical180,13-19,reproductive_organs,3,2,1,0.095700,0.051633,0.029600,0.022033,batch of fruits,4
+random_img,cam4_vertical180,13-19,all_seven_classes,7,4,3,0.095700,0.095686,0.095675,0.000011,batch of fruits;axillary shoot;shoot,4
+random_img,cam4_vertical180,13-19,shoot_organs,2,0,2,0.095700,0.095700,undefined,fabricated,axillary shoot;shoot,4
+random_img,cam4_vertical180,13-19,leaf_and_whole_plant,2,2,0,0.095700,0.161750,0.161750,0.000000,,4
+random_img,cam4_vertical180,20-29,reproductive_organs,3,2,1,0.146200,0.049700,0.001450,0.048250,batch of fruits,5
+random_img,cam4_vertical180,20-29,all_seven_classes,7,5,2,0.146200,0.146229,0.146240,-0.000011,batch of fruits;shoot,5
+random_img,cam4_vertical180,20-29,shoot_organs,2,1,1,0.146200,0.073100,0.000000,0.073100,shoot,5
+random_img,cam4_vertical180,20-29,leaf_and_whole_plant,2,2,0,0.146200,0.364150,0.364150,0.000000,,5
+random_img,cam4_vertical180,51-59,reproductive_organs,3,2,1,0.148000,0.054033,0.007050,0.046983,batch of fruits,5
+random_img,cam4_vertical180,51-59,all_seven_classes,7,5,2,0.148000,0.148000,0.148000,0.000000,batch of fruits;shoot,5
+random_img,cam4_vertical180,51-59,shoot_organs,2,1,1,0.148000,0.074000,0.000000,0.074000,shoot,5
+random_img,cam4_vertical180,51-59,leaf_and_whole_plant,2,2,0,0.148000,0.362950,0.362950,0.000000,,5
+random_img,cam4_vertical180,60-69,reproductive_organs,3,3,0,0.109800,0.020000,0.020000,0.000000,,7
+random_img,cam4_vertical180,60-69,all_seven_classes,7,7,0,0.109800,0.109757,0.109757,0.000000,,7
+random_img,cam4_vertical180,60-69,shoot_organs,2,2,0,0.109800,0.000000,0.000000,0.000000,,7
+random_img,cam4_vertical180,60-69,leaf_and_whole_plant,2,2,0,0.109800,0.354150,0.354150,0.000000,,7
+random_img,cam4_vertical180,70-79,reproductive_organs,3,3,0,0.132400,0.035567,0.035567,0.000000,,6
+random_img,cam4_vertical180,70-79,all_seven_classes,7,6,1,0.132400,0.132371,0.132367,0.000005,shoot,6
+random_img,cam4_vertical180,70-79,shoot_organs,2,1,1,0.132400,0.066200,0.000000,0.066200,shoot,6
+random_img,cam4_vertical180,70-79,leaf_and_whole_plant,2,2,0,0.132400,0.343750,0.343750,0.000000,,6
+random_img,cam4_vertical180,80-89,reproductive_organs,3,3,0,0.185300,0.160333,0.160333,0.000000,,6
+random_img,cam4_vertical180,80-89,all_seven_classes,7,6,1,0.185300,0.185314,0.185317,-0.000002,shoot,6
+random_img,cam4_vertical180,80-89,shoot_organs,2,1,1,0.185300,0.092650,0.000000,0.092650,shoot,6
+random_img,cam4_vertical180,80-89,leaf_and_whole_plant,2,2,0,0.185300,0.315450,0.315450,0.000000,,6
+per_set,cam1_bottom45,13-19,reproductive_organs,3,0,3,0.447900,0.447900,undefined,fabricated,rispe;batch of flowers;batch of fruits,3
+per_set,cam1_bottom45,13-19,all_seven_classes,7,3,4,0.447900,0.447900,0.447900,0.000000,batch of flowers;batch of fruits;rispe;shoot,3
+per_set,cam1_bottom45,13-19,shoot_organs,2,1,1,0.447900,0.226450,0.005000,0.221450,shoot,3
+per_set,cam1_bottom45,13-19,leaf_and_whole_plant,2,2,0,0.447900,0.669350,0.669350,0.000000,,3
+per_set,cam1_bottom45,20-29,reproductive_organs,3,2,1,0.241000,0.086867,0.009800,0.077067,batch of fruits,5
+per_set,cam1_bottom45,20-29,all_seven_classes,7,5,2,0.241000,0.241000,0.241000,0.000000,batch of fruits;shoot,5
+per_set,cam1_bottom45,20-29,shoot_organs,2,1,1,0.241000,0.120500,0.000000,0.120500,shoot,5
+per_set,cam1_bottom45,20-29,leaf_and_whole_plant,2,2,0,0.241000,0.592700,0.592700,0.000000,,5
+per_set,cam1_bottom45,51-59,reproductive_organs,3,2,1,0.319700,0.214633,0.162100,0.052533,batch of fruits,5
+per_set,cam1_bottom45,51-59,all_seven_classes,7,5,2,0.319700,0.319700,0.319700,0.000000,batch of fruits;shoot,5
+per_set,cam1_bottom45,51-59,shoot_organs,2,1,1,0.319700,0.186100,0.052500,0.133600,shoot,5
+per_set,cam1_bottom45,51-59,leaf_and_whole_plant,2,2,0,0.319700,0.610900,0.610900,0.000000,,5
+per_set,cam1_bottom45,60-69,reproductive_organs,3,3,0,0.237900,0.078867,0.078867,0.000000,,6
+per_set,cam1_bottom45,60-69,all_seven_classes,7,6,1,0.237900,0.237900,0.237900,0.000000,shoot,6
+per_set,cam1_bottom45,60-69,shoot_organs,2,1,1,0.237900,0.127750,0.017600,0.110150,shoot,6
+per_set,cam1_bottom45,60-69,leaf_and_whole_plant,2,2,0,0.237900,0.586600,0.586600,0.000000,,6
+per_set,cam1_bottom45,70-79,reproductive_organs,3,3,0,0.282000,0.196467,0.196467,0.000000,,6
+per_set,cam1_bottom45,70-79,all_seven_classes,7,6,1,0.282000,0.281971,0.281967,0.000005,shoot,6
+per_set,cam1_bottom45,70-79,shoot_organs,2,1,1,0.282000,0.145600,0.009200,0.136400,shoot,6
+per_set,cam1_bottom45,70-79,leaf_and_whole_plant,2,2,0,0.282000,0.546600,0.546600,0.000000,,6
+per_set,cam1_bottom45,80-89,reproductive_organs,3,3,0,0.383900,0.291033,0.291033,0.000000,,5
+per_set,cam1_bottom45,80-89,all_seven_classes,7,5,2,0.383900,0.383886,0.383880,0.000006,axillary shoot;shoot,5
+per_set,cam1_bottom45,80-89,shoot_organs,2,0,2,0.383900,0.383900,undefined,fabricated,axillary shoot;shoot,5
+per_set,cam1_bottom45,80-89,leaf_and_whole_plant,2,2,0,0.383900,0.523150,0.523150,0.000000,,5
+per_set,cam2_horizontal90,13-19,reproductive_organs,3,0,3,0.881500,0.881500,undefined,fabricated,rispe;batch of flowers;batch of fruits,2
+per_set,cam2_horizontal90,13-19,all_seven_classes,7,2,5,0.881500,0.881500,0.881500,0.000000,batch of flowers;batch of fruits;rispe;axillary shoot;shoot,2
+per_set,cam2_horizontal90,13-19,shoot_organs,2,0,2,0.881500,0.881500,undefined,fabricated,axillary shoot;shoot,2
+per_set,cam2_horizontal90,13-19,leaf_and_whole_plant,2,2,0,0.881500,0.881500,0.881500,0.000000,,2
+per_set,cam2_horizontal90,20-29,reproductive_organs,3,0,3,0.486800,0.486800,undefined,fabricated,rispe;batch of flowers;batch of fruits,4
+per_set,cam2_horizontal90,20-29,all_seven_classes,7,4,3,0.486800,0.486786,0.486775,0.000011,batch of flowers;batch of fruits;rispe,4
+per_set,cam2_horizontal90,20-29,shoot_organs,2,2,0,0.486800,0.140050,0.140050,0.000000,,4
+per_set,cam2_horizontal90,20-29,leaf_and_whole_plant,2,2,0,0.486800,0.833500,0.833500,0.000000,,4
+per_set,cam2_horizontal90,51-59,reproductive_organs,3,2,1,0.466100,0.362167,0.310200,0.051967,batch of fruits,6
+per_set,cam2_horizontal90,51-59,all_seven_classes,7,6,1,0.466100,0.466086,0.466083,0.000002,batch of fruits,6
+per_set,cam2_horizontal90,51-59,shoot_organs,2,2,0,0.466100,0.217400,0.217400,0.000000,,6
+per_set,cam2_horizontal90,51-59,leaf_and_whole_plant,2,2,0,0.466100,0.870650,0.870650,0.000000,,6
+per_set,cam2_horizontal90,60-69,reproductive_organs,3,3,0,0.404300,0.341633,0.341633,0.000000,,7
+per_set,cam2_horizontal90,60-69,all_seven_classes,7,7,0,0.404300,0.404257,0.404257,0.000000,,7
+per_set,cam2_horizontal90,60-69,shoot_organs,2,2,0,0.404300,0.065800,0.065800,0.000000,,7
+per_set,cam2_horizontal90,60-69,leaf_and_whole_plant,2,2,0,0.404300,0.836650,0.836650,0.000000,,7
+per_set,cam2_horizontal90,70-79,reproductive_organs,3,3,0,0.456500,0.468700,0.468700,0.000000,,7
+per_set,cam2_horizontal90,70-79,all_seven_classes,7,7,0,0.456500,0.456457,0.456457,0.000000,,7
+per_set,cam2_horizontal90,70-79,shoot_organs,2,2,0,0.456500,0.097300,0.097300,0.000000,,7
+per_set,cam2_horizontal90,70-79,leaf_and_whole_plant,2,2,0,0.456500,0.797250,0.797250,0.000000,,7
+per_set,cam2_horizontal90,80-89,reproductive_organs,3,3,0,0.613400,0.500700,0.500700,0.000000,,5
+per_set,cam2_horizontal90,80-89,all_seven_classes,7,5,2,0.613400,0.613414,0.613420,-0.000006,axillary shoot;shoot,5
+per_set,cam2_horizontal90,80-89,shoot_organs,2,0,2,0.613400,0.613400,undefined,fabricated,axillary shoot;shoot,5
+per_set,cam2_horizontal90,80-89,leaf_and_whole_plant,2,2,0,0.613400,0.782500,0.782500,0.000000,,5
+per_set,cam3_tilttop135,13-19,reproductive_organs,3,2,1,0.406900,0.309367,0.260600,0.048767,batch of fruits,4
+per_set,cam3_tilttop135,13-19,all_seven_classes,7,4,3,0.406900,0.406886,0.406875,0.000011,batch of fruits;axillary shoot;shoot,4
+per_set,cam3_tilttop135,13-19,shoot_organs,2,0,2,0.406900,0.406900,undefined,fabricated,axillary shoot;shoot,4
+per_set,cam3_tilttop135,13-19,leaf_and_whole_plant,2,2,0,0.406900,0.553150,0.553150,0.000000,,4
+per_set,cam3_tilttop135,20-29,reproductive_organs,3,2,1,0.476400,0.374400,0.323400,0.051000,batch of fruits,4
+per_set,cam3_tilttop135,20-29,all_seven_classes,7,4,3,0.476400,0.476386,0.476375,0.000011,batch of fruits;axillary shoot;shoot,4
+per_set,cam3_tilttop135,20-29,shoot_organs,2,0,2,0.476400,0.476400,undefined,fabricated,axillary shoot;shoot,4
+per_set,cam3_tilttop135,20-29,leaf_and_whole_plant,2,2,0,0.476400,0.629350,0.629350,0.000000,,4
+per_set,cam3_tilttop135,51-59,reproductive_organs,3,2,1,0.267000,0.092100,0.004650,0.087450,batch of fruits,5
+per_set,cam3_tilttop135,51-59,all_seven_classes,7,5,2,0.267000,0.266986,0.266980,0.000006,batch of fruits;shoot,5
+per_set,cam3_tilttop135,51-59,shoot_organs,2,1,1,0.267000,0.151800,0.036600,0.115200,shoot,5
+per_set,cam3_tilttop135,51-59,leaf_and_whole_plant,2,2,0,0.267000,0.644500,0.644500,0.000000,,5
+per_set,cam3_tilttop135,60-69,reproductive_organs,3,3,0,0.257500,0.188200,0.188200,0.000000,,7
+per_set,cam3_tilttop135,60-69,all_seven_classes,7,7,0,0.257500,0.257543,0.257543,0.000000,,7
+per_set,cam3_tilttop135,60-69,shoot_organs,2,2,0,0.257500,0.070850,0.070850,0.000000,,7
+per_set,cam3_tilttop135,60-69,leaf_and_whole_plant,2,2,0,0.257500,0.548250,0.548250,0.000000,,7
+per_set,cam3_tilttop135,70-79,reproductive_organs,3,3,0,0.279700,0.190700,0.190700,0.000000,,6
+per_set,cam3_tilttop135,70-79,all_seven_classes,7,6,1,0.279700,0.279714,0.279717,-0.000002,shoot,6
+per_set,cam3_tilttop135,70-79,shoot_organs,2,1,1,0.279700,0.229750,0.179800,0.049950,shoot,6
+per_set,cam3_tilttop135,70-79,leaf_and_whole_plant,2,2,0,0.279700,0.463200,0.463200,0.000000,,6
+per_set,cam3_tilttop135,80-89,reproductive_organs,3,3,0,0.252600,0.246167,0.246167,0.000000,,6
+per_set,cam3_tilttop135,80-89,all_seven_classes,7,6,1,0.252600,0.252571,0.252567,0.000005,shoot,6
+per_set,cam3_tilttop135,80-89,shoot_organs,2,1,1,0.252600,0.127000,0.001400,0.125600,shoot,6
+per_set,cam3_tilttop135,80-89,leaf_and_whole_plant,2,2,0,0.252600,0.387750,0.387750,0.000000,,6
+per_set,cam4_vertical180,13-19,reproductive_organs,3,2,1,0.110000,0.039067,0.003600,0.035467,batch of fruits,4
+per_set,cam4_vertical180,13-19,all_seven_classes,7,4,3,0.110000,0.110029,0.110050,-0.000021,batch of fruits;axillary shoot;shoot,4
+per_set,cam4_vertical180,13-19,shoot_organs,2,0,2,0.110000,0.110000,undefined,fabricated,axillary shoot;shoot,4
+per_set,cam4_vertical180,13-19,leaf_and_whole_plant,2,2,0,0.110000,0.216500,0.216500,0.000000,,4
+per_set,cam4_vertical180,20-29,reproductive_organs,3,2,1,0.153800,0.051267,0.000000,0.051267,batch of fruits,5
+per_set,cam4_vertical180,20-29,all_seven_classes,7,5,2,0.153800,0.153814,0.153820,-0.000006,batch of fruits;shoot,5
+per_set,cam4_vertical180,20-29,shoot_organs,2,1,1,0.153800,0.076900,0.000000,0.076900,shoot,5
+per_set,cam4_vertical180,20-29,leaf_and_whole_plant,2,2,0,0.153800,0.384550,0.384550,0.000000,,5
+per_set,cam4_vertical180,51-59,reproductive_organs,3,2,1,0.112100,0.037433,0.000100,0.037333,batch of fruits,6
+per_set,cam4_vertical180,51-59,all_seven_classes,7,6,1,0.112100,0.112086,0.112083,0.000002,batch of fruits,6
+per_set,cam4_vertical180,51-59,shoot_organs,2,2,0,0.112100,0.000000,0.000000,0.000000,,6
+per_set,cam4_vertical180,51-59,leaf_and_whole_plant,2,2,0,0.112100,0.336150,0.336150,0.000000,,6
+per_set,cam4_vertical180,60-69,reproductive_organs,3,3,0,0.105300,0.019700,0.019700,0.000000,,7
+per_set,cam4_vertical180,60-69,all_seven_classes,7,7,0,0.105300,0.105243,0.105243,0.000000,,7
+per_set,cam4_vertical180,60-69,shoot_organs,2,2,0,0.105300,0.000000,0.000000,0.000000,,7
+per_set,cam4_vertical180,60-69,leaf_and_whole_plant,2,2,0,0.105300,0.338800,0.338800,0.000000,,7
+per_set,cam4_vertical180,70-79,reproductive_organs,3,3,0,0.116500,0.036633,0.036633,0.000000,,7
+per_set,cam4_vertical180,70-79,all_seven_classes,7,7,0,0.116500,0.116500,0.116500,0.000000,,7
+per_set,cam4_vertical180,70-79,shoot_organs,2,2,0,0.116500,0.000000,0.000000,0.000000,,7
+per_set,cam4_vertical180,70-79,leaf_and_whole_plant,2,2,0,0.116500,0.352800,0.352800,0.000000,,7
+per_set,cam4_vertical180,80-89,reproductive_organs,3,3,0,0.182800,0.160533,0.160533,0.000000,,6
+per_set,cam4_vertical180,80-89,all_seven_classes,7,6,1,0.182800,0.182800,0.182800,0.000000,shoot,6
+per_set,cam4_vertical180,80-89,shoot_organs,2,1,1,0.182800,0.091400,0.000000,0.091400,shoot,6
+per_set,cam4_vertical180,80-89,leaf_and_whole_plant,2,2,0,0.182800,0.307600,0.307600,0.000000,,6
+per_plant,cam1_bottom45,13-19,reproductive_organs,3,1,2,0.316000,0.211133,0.001400,0.209733,batch of flowers;batch of fruits,4
+per_plant,cam1_bottom45,13-19,all_seven_classes,7,4,3,0.316000,0.316014,0.316025,-0.000011,batch of flowers;batch of fruits;shoot,4
+per_plant,cam1_bottom45,13-19,shoot_organs,2,1,1,0.316000,0.160600,0.005200,0.155400,shoot,4
+per_plant,cam1_bottom45,13-19,leaf_and_whole_plant,2,2,0,0.316000,0.628750,0.628750,0.000000,,4
+per_plant,cam1_bottom45,20-29,reproductive_organs,3,1,2,0.306300,0.204200,0.000000,0.204200,batch of flowers;batch of fruits,4
+per_plant,cam1_bottom45,20-29,all_seven_classes,7,4,3,0.306300,0.306314,0.306325,-0.000011,batch of flowers;batch of fruits;shoot,4
+per_plant,cam1_bottom45,20-29,shoot_organs,2,1,1,0.306300,0.153150,0.000000,0.153150,shoot,4
+per_plant,cam1_bottom45,20-29,leaf_and_whole_plant,2,2,0,0.306300,0.612650,0.612650,0.000000,,4
+per_plant,cam1_bottom45,51-59,reproductive_organs,3,3,0,0.300400,0.166600,0.166600,0.000000,,6
+per_plant,cam1_bottom45,51-59,all_seven_classes,7,6,1,0.300400,0.300443,0.300450,-0.000007,shoot,6
+per_plant,cam1_bottom45,51-59,shoot_organs,2,1,1,0.300400,0.175450,0.050500,0.124950,shoot,6
+per_plant,cam1_bottom45,51-59,leaf_and_whole_plant,2,2,0,0.300400,0.626200,0.626200,0.000000,,6
+per_plant,cam1_bottom45,60-69,reproductive_organs,3,3,0,0.251500,0.106067,0.106067,0.000000,,7
+per_plant,cam1_bottom45,60-69,all_seven_classes,7,7,0,0.251500,0.251457,0.251457,0.000000,,7
+per_plant,cam1_bottom45,60-69,shoot_organs,2,2,0,0.251500,0.108200,0.108200,0.000000,,7
+per_plant,cam1_bottom45,60-69,leaf_and_whole_plant,2,2,0,0.251500,0.612800,0.612800,0.000000,,7
+per_plant,cam1_bottom45,70-79,reproductive_organs,3,3,0,0.245600,0.147400,0.147400,0.000000,,6
+per_plant,cam1_bottom45,70-79,all_seven_classes,7,6,1,0.245600,0.245586,0.245583,0.000002,shoot,6
+per_plant,cam1_bottom45,70-79,shoot_organs,2,1,1,0.245600,0.125900,0.006200,0.119700,shoot,6
+per_plant,cam1_bottom45,70-79,leaf_and_whole_plant,2,2,0,0.245600,0.512550,0.512550,0.000000,,6
+per_plant,cam1_bottom45,80-89,reproductive_organs,3,3,0,0.328700,0.258467,0.258467,0.000000,,5
+per_plant,cam1_bottom45,80-89,all_seven_classes,7,5,2,0.328700,0.328700,0.328700,0.000000,axillary shoot;shoot,5
+per_plant,cam1_bottom45,80-89,shoot_organs,2,0,2,0.328700,0.328700,undefined,fabricated,axillary shoot;shoot,5
+per_plant,cam1_bottom45,80-89,leaf_and_whole_plant,2,2,0,0.328700,0.434050,0.434050,0.000000,,5
+per_plant,cam2_horizontal90,13-19,reproductive_organs,3,1,2,0.648800,0.697867,0.796000,-0.098133,batch of flowers;batch of fruits,4
+per_plant,cam2_horizontal90,13-19,all_seven_classes,7,4,3,0.648800,0.648814,0.648825,-0.000011,batch of flowers;batch of fruits;shoot,4
+per_plant,cam2_horizontal90,13-19,shoot_organs,2,1,1,0.648800,0.341250,0.033700,0.307550,shoot,4
+per_plant,cam2_horizontal90,13-19,leaf_and_whole_plant,2,2,0,0.648800,0.882800,0.882800,0.000000,,4
+per_plant,cam2_horizontal90,20-29,reproductive_organs,3,2,1,0.397600,0.355700,0.334750,0.020950,batch of fruits,6
+per_plant,cam2_horizontal90,20-29,all_seven_classes,7,6,1,0.397600,0.397557,0.397550,0.000007,batch of fruits,6
+per_plant,cam2_horizontal90,20-29,shoot_organs,2,2,0,0.397600,0.025200,0.025200,0.000000,,6
+per_plant,cam2_horizontal90,20-29,leaf_and_whole_plant,2,2,0,0.397600,0.832700,0.832700,0.000000,,6
+per_plant,cam2_horizontal90,51-59,reproductive_organs,3,3,0,0.364700,0.107533,0.107533,0.000000,,6
+per_plant,cam2_horizontal90,51-59,all_seven_classes,7,6,1,0.364700,0.364686,0.364683,0.000002,shoot,6
+per_plant,cam2_horizontal90,51-59,shoot_organs,2,1,1,0.364700,0.259200,0.153700,0.105500,shoot,6
+per_plant,cam2_horizontal90,51-59,leaf_and_whole_plant,2,2,0,0.364700,0.855900,0.855900,0.000000,,6
+per_plant,cam2_horizontal90,60-69,reproductive_organs,3,3,0,0.429700,0.284333,0.284333,0.000000,,7
+per_plant,cam2_horizontal90,60-69,all_seven_classes,7,7,0,0.429700,0.429729,0.429729,0.000000,,7
+per_plant,cam2_horizontal90,60-69,shoot_organs,2,2,0,0.429700,0.246450,0.246450,0.000000,,7
+per_plant,cam2_horizontal90,60-69,leaf_and_whole_plant,2,2,0,0.429700,0.831100,0.831100,0.000000,,7
+per_plant,cam2_horizontal90,70-79,reproductive_organs,3,3,0,0.444600,0.389867,0.389867,0.000000,,6
+per_plant,cam2_horizontal90,70-79,all_seven_classes,7,6,1,0.444600,0.444614,0.444617,-0.000002,shoot,6
+per_plant,cam2_horizontal90,70-79,shoot_organs,2,1,1,0.444600,0.223650,0.002700,0.220950,shoot,6
+per_plant,cam2_horizontal90,70-79,leaf_and_whole_plant,2,2,0,0.444600,0.747700,0.747700,0.000000,,6
+per_plant,cam2_horizontal90,80-89,reproductive_organs,3,3,0,0.491600,0.492367,0.492367,0.000000,,6
+per_plant,cam2_horizontal90,80-89,all_seven_classes,7,6,1,0.491600,0.491571,0.491567,0.000005,shoot,6
+per_plant,cam2_horizontal90,80-89,shoot_organs,2,1,1,0.491600,0.245800,0.000000,0.245800,shoot,6
+per_plant,cam2_horizontal90,80-89,leaf_and_whole_plant,2,2,0,0.491600,0.736150,0.736150,0.000000,,6
+per_plant,cam3_tilttop135,13-19,reproductive_organs,3,2,1,0.440100,0.412433,0.398600,0.013833,batch of fruits,5
+per_plant,cam3_tilttop135,13-19,all_seven_classes,7,5,2,0.440100,0.440114,0.440120,-0.000006,batch of fruits;shoot,5
+per_plant,cam3_tilttop135,13-19,shoot_organs,2,1,1,0.440100,0.369300,0.298500,0.070800,shoot,5
+per_plant,cam3_tilttop135,13-19,leaf_and_whole_plant,2,2,0,0.440100,0.552450,0.552450,0.000000,,5
+per_plant,cam3_tilttop135,20-29,reproductive_organs,3,2,1,0.353300,0.170900,0.079700,0.091200,batch of fruits,4
+per_plant,cam3_tilttop135,20-29,all_seven_classes,7,4,3,0.353300,0.353286,0.353275,0.000011,batch of fruits;axillary shoot;shoot,4
+per_plant,cam3_tilttop135,20-29,shoot_organs,2,0,2,0.353300,0.353300,undefined,fabricated,axillary shoot;shoot,4
+per_plant,cam3_tilttop135,20-29,leaf_and_whole_plant,2,2,0,0.353300,0.626850,0.626850,0.000000,,4
+per_plant,cam3_tilttop135,51-59,reproductive_organs,3,2,1,0.248900,0.117433,0.051700,0.065733,batch of fruits,5
+per_plant,cam3_tilttop135,51-59,all_seven_classes,7,5,2,0.248900,0.248871,0.248860,0.000011,batch of fruits;shoot,5
+per_plant,cam3_tilttop135,51-59,shoot_organs,2,1,1,0.248900,0.134800,0.020700,0.114100,shoot,5
+per_plant,cam3_tilttop135,51-59,leaf_and_whole_plant,2,2,0,0.248900,0.560100,0.560100,0.000000,,5
+per_plant,cam3_tilttop135,60-69,reproductive_organs,3,3,0,0.191300,0.091033,0.091033,0.000000,,7
+per_plant,cam3_tilttop135,60-69,all_seven_classes,7,7,0,0.191300,0.191286,0.191286,0.000000,,7
+per_plant,cam3_tilttop135,60-69,shoot_organs,2,2,0,0.191300,0.026950,0.026950,0.000000,,7
+per_plant,cam3_tilttop135,60-69,leaf_and_whole_plant,2,2,0,0.191300,0.506000,0.506000,0.000000,,7
+per_plant,cam3_tilttop135,70-79,reproductive_organs,3,3,0,0.210900,0.117100,0.117100,0.000000,,5
+per_plant,cam3_tilttop135,70-79,all_seven_classes,7,5,2,0.210900,0.210900,0.210900,0.000000,axillary shoot;shoot,5
+per_plant,cam3_tilttop135,70-79,shoot_organs,2,0,2,0.210900,0.210900,undefined,fabricated,axillary shoot;shoot,5
+per_plant,cam3_tilttop135,70-79,leaf_and_whole_plant,2,2,0,0.210900,0.351600,0.351600,0.000000,,5
+per_plant,cam3_tilttop135,80-89,reproductive_organs,3,3,0,0.256500,0.222067,0.222067,0.000000,,5
+per_plant,cam3_tilttop135,80-89,all_seven_classes,7,5,2,0.256500,0.256500,0.256500,-0.000000,axillary shoot;shoot,5
+per_plant,cam3_tilttop135,80-89,shoot_organs,2,0,2,0.256500,0.256500,undefined,fabricated,axillary shoot;shoot,5
+per_plant,cam3_tilttop135,80-89,leaf_and_whole_plant,2,2,0,0.256500,0.308150,0.308150,0.000000,,5
+per_plant,cam4_vertical180,13-19,reproductive_organs,3,2,1,0.100900,0.036333,0.004050,0.032283,batch of fruits,4
+per_plant,cam4_vertical180,13-19,all_seven_classes,7,4,3,0.100900,0.100914,0.100925,-0.000011,batch of fruits;axillary shoot;shoot,4
+per_plant,cam4_vertical180,13-19,shoot_organs,2,0,2,0.100900,0.100900,undefined,fabricated,axillary shoot;shoot,4
+per_plant,cam4_vertical180,13-19,leaf_and_whole_plant,2,2,0,0.100900,0.197800,0.197800,0.000000,,4
+per_plant,cam4_vertical180,20-29,reproductive_organs,3,2,1,0.171100,0.060767,0.005600,0.055167,batch of fruits,4
+per_plant,cam4_vertical180,20-29,all_seven_classes,7,4,3,0.171100,0.171071,0.171050,0.000021,batch of fruits;axillary shoot;shoot,4
+per_plant,cam4_vertical180,20-29,shoot_organs,2,0,2,0.171100,0.171100,undefined,fabricated,axillary shoot;shoot,4
+per_plant,cam4_vertical180,20-29,leaf_and_whole_plant,2,2,0,0.171100,0.336500,0.336500,0.000000,,4
+per_plant,cam4_vertical180,51-59,reproductive_organs,3,3,0,0.154000,0.001133,0.001133,0.000000,,5
+per_plant,cam4_vertical180,51-59,all_seven_classes,7,5,2,0.154000,0.153957,0.153940,0.000017,axillary shoot;shoot,5
+per_plant,cam4_vertical180,51-59,shoot_organs,2,0,2,0.154000,0.154000,undefined,fabricated,axillary shoot;shoot,5
+per_plant,cam4_vertical180,51-59,leaf_and_whole_plant,2,2,0,0.154000,0.383150,0.383150,0.000000,,5
+per_plant,cam4_vertical180,60-69,reproductive_organs,3,3,0,0.109200,0.011933,0.011933,0.000000,,7
+per_plant,cam4_vertical180,60-69,all_seven_classes,7,7,0,0.109200,0.109214,0.109214,0.000000,,7
+per_plant,cam4_vertical180,60-69,shoot_organs,2,2,0,0.109200,0.000000,0.000000,0.000000,,7
+per_plant,cam4_vertical180,60-69,leaf_and_whole_plant,2,2,0,0.109200,0.364350,0.364350,0.000000,,7
+per_plant,cam4_vertical180,70-79,reproductive_organs,3,3,0,0.110200,0.011333,0.011333,0.000000,,6
+per_plant,cam4_vertical180,70-79,all_seven_classes,7,6,1,0.110200,0.110186,0.110183,0.000002,shoot,6
+per_plant,cam4_vertical180,70-79,shoot_organs,2,1,1,0.110200,0.055100,0.000000,0.055100,shoot,6
+per_plant,cam4_vertical180,70-79,leaf_and_whole_plant,2,2,0,0.110200,0.313550,0.313550,0.000000,,6
+per_plant,cam4_vertical180,80-89,reproductive_organs,3,3,0,0.240200,0.216967,0.216967,0.000000,,5
+per_plant,cam4_vertical180,80-89,all_seven_classes,7,5,2,0.240200,0.240229,0.240240,-0.000011,axillary shoot;shoot,5
+per_plant,cam4_vertical180,80-89,shoot_organs,2,0,2,0.240200,0.240200,undefined,fabricated,axillary shoot;shoot,5
+per_plant,cam4_vertical180,80-89,leaf_and_whole_plant,2,2,0,0.240200,0.275150,0.275150,0.000000,,5

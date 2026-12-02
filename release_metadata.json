@@ -35,7 +35,15 @@
     "T12*",
     "T16",
     "T17",
-    "T18"
+    "T18",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
   ],
   "path_conventions": {
     "source_default": "data/TomatoMAP",
@@ -49,7 +57,19 @@
     "All CSV/JSON numerical values are retained. Original per-table src columns were removed; the original numerical inputs are fingerprinted below without unavailable machine paths.",
     "Unavailable run-directory fields are omitted from prediction metadata. Archived paired image lists contain package-relative paths.",
     "Descriptions, runtime messages and support notes are English; internal task/lab-log references are excluded.",
-    "Class order, protocol algorithms and AP formulas are retained. Full-view overlap is descriptive; cam2 alone enters training and validation."
+    "Class order, protocol algorithms and AP formulas are retained. Full-view overlap is descriptive; cam2 alone enters training and validation.",
+    "Held-out-stage dump sidecars dropped in this revision omit run_dir and rewrite the image-list path to package-relative form, matching the archived per_set sidecars; no numerical field was altered.",
+    "P1 sums each class set in sorted order. Set iteration order otherwise depends on PYTHONHASHSEED, which changes float summation order and therefore the residual column. With sorted summation the archived maximum residual is 2.220e-16 over 384 contrasts and is identical under PYTHONHASHSEED 0, 1 and 12345.",
+    "Bootstrap resamples that leave a fixed class without ground truth are counted invalid and excluded from the percentiles; they are never imputed. All 500 draws per cell are valid in both held-out arms.",
+    "Figures are produced by scripts/make_figures.py from the bundled tables only; they rebuild without the upstream dataset, so the vector PDFs here are illustrative of the bundled numbers rather than an independent result.",
+    "Held-out-stage dump sidecars dropped in this revision omit run_dir and rewrite the image-list path to package-relative form, matching the archived per_set sidecars; no numerical field was altered.",
+    "P1 sums each class set in sorted order. Set iteration order otherwise depends on PYTHONHASHSEED, which changes float summation order and therefore the residual column. With sorted summation the archived maximum residual is 2.220e-16 over 384 contrasts and is identical under PYTHONHASHSEED 0, 1 and 12345.",
+    "Bootstrap resamples that leave a fixed class without ground truth are counted invalid and excluded from the percentiles; they are never imputed. All 500 draws per cell are valid in both held-out arms.",
+    "Figures are produced by scripts/make_figures.py from the bundled tables only; they rebuild without the upstream dataset, so the vector PDFs here are illustrative of the bundled numbers rather than an independent result.",
+    "Held-out-stage dump sidecars dropped in this revision omit run_dir and rewrite the image-list path to package-relative form, matching the archived per_set sidecars; no numerical field was altered.",
+    "P1 sums each class set in sorted order. Set iteration order otherwise depends on PYTHONHASHSEED, which changes float summation order and therefore the residual column. With sorted summation the archived maximum residual is 2.220e-16 over 384 contrasts and is identical under PYTHONHASHSEED 0, 1 and 12345.",
+    "Bootstrap resamples that leave a fixed class without ground truth are counted invalid and excluded from the percentiles; they are never imputed. All 500 draws per cell are valid in both held-out arms.",
+    "Figures are produced by scripts/make_figures.py from the bundled tables only; they rebuild without the upstream dataset, so the vector PDFs here are illustrative of the bundled numbers rather than an independent result."
   ],
   "initial_weights": [
     {
@@ -1107,9 +1127,24 @@
   ],
   "files": [
     {
+      "path": ".gitignore",
+      "bytes": 174,
+      "sha256": "671c5d60d225f6230f3c1629794b16a89d3f0888fc751f2d97eda173cdc40aeb"
+    },
+    {
       "path": "CITATION.cff",
       "bytes": 637,
       "sha256": "fe87df5ad365eae6637720859ef45cd7ed8d77e4ff0ae43aefdfd7d44db68806"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9998,
+      "sha256": "c344302fec6ff25636755acccc50c277e2d841bc5363307fef71671ac0da756a"
+    },
+    {
+      "path": "USAGE.txt",
+      "bytes": 8130,
+      "sha256": "fb535cae93beac68506302bc77e12436082c6715948152c6cde219fd9cf4f4be"
     },
     {
       "path": "config.json",
@@ -1122,14 +1157,64 @@
       "sha256": "eca058c9dfe1d508ca9fd224cd36a0d059144d10a02ff0d0381f949b59f8ff36"
     },
     {
+      "path": "figs/fig1_protocol.pdf",
+      "bytes": 39937,
+      "sha256": "f6df9071544c22eb3be8c0838edc5ad303c48586248a4abc1404fa57d414e4c8"
+    },
+    {
+      "path": "figs/fig2_support_matrix.pdf",
+      "bytes": 33061,
+      "sha256": "616efe72fe53e7da6a39b45aad36282257e3c9a54984fb32261f2182b68f979b"
+    },
+    {
+      "path": "figs/fig3_decomposition.pdf",
+      "bytes": 21200,
+      "sha256": "41b08fb9eef0c980d3054778b6e7515222dbeeb445089e48fa66d521434cd0e8"
+    },
+    {
+      "path": "figs/fig4_stage_profiles.pdf",
+      "bytes": 18060,
+      "sha256": "5a1587f66c5a0c11049f2d086b744cd7fb8abe90a52eb9ca45eb6f737245d1ca"
+    },
+    {
+      "path": "figs/fig5_localisation.pdf",
+      "bytes": 28687,
+      "sha256": "b4f4360a6f2550756488d532d21ceaff96c9a5b4bd6432acd4fd01d845aa2657"
+    },
+    {
+      "path": "figs/fig6_retention.pdf",
+      "bytes": 22237,
+      "sha256": "2b50a5cdb4950562107e74961092296fb3e2263717db780bc67df586e9405b10"
+    },
+    {
       "path": "requirements.txt",
       "bytes": 238,
       "sha256": "93e9ef93c61c345c05825297938f957f83d23f634137b53000d4b13bc1b884d6"
     },
     {
+      "path": "scripts/holdout_domain_analysis.py",
+      "bytes": 9873,
+      "sha256": "9cbf0463caa8db3a32c04a1802c4190f1e0322453280de14dcf647e2c23f0108"
+    },
+    {
+      "path": "scripts/make_figures.py",
+      "bytes": 18619,
+      "sha256": "398619d0350c8c5cf8a88f2c737eec77c184b0396bab9a18cd60e67cf1dacceb"
+    },
+    {
+      "path": "scripts/run_holdout_dumps.sh",
+      "bytes": 1325,
+      "sha256": "8883aaf855ff8ae9ce720b050bed04d6823feac8659a2616adffe5302f06aadd"
+    },
+    {
       "path": "scripts/stage_view_analysis.py",
       "bytes": 9817,
       "sha256": "bb176231256c5120434cc39dfec8192c5a44a53bcfc4d4cfee14ce4f79ac89a7"
+    },
+    {
+      "path": "scripts/support_analysis.py",
+      "bytes": 17387,
+      "sha256": "30cf3648d809abc63c25632710ae350c9127376079d66b8702fc9670f6177a2c"
     },
     {
       "path": "scripts/tm_band_naming.py",
@@ -1140,6 +1225,11 @@
       "path": "scripts/tm_bbch_gap.py",
       "bytes": 7100,
       "sha256": "6d84581971e7975de6ba3af6e8d1cc73b749cefc5d30c9c22e27fc1427d83c81"
+    },
+    {
+      "path": "scripts/tm_boot.py",
+      "bytes": 24462,
+      "sha256": "c06c5e7ceb4929485b0c8a7394c6ea33cf432628a6a3a36ea432ded30eb8e44c"
     },
     {
       "path": "scripts/tm_class_stage.py",
@@ -1185,6 +1275,56 @@
       "path": "scripts/tm_train.py",
       "bytes": 4615,
       "sha256": "fcdd6761493feef9860bd0c3554006959208cc5bd3ddb8097a11553569c0b068"
+    },
+    {
+      "path": "tables/P1_decomposition.csv",
+      "bytes": 88948,
+      "sha256": "04fc1c57e10ef20aa7bb4b9b7f8cce93935346ed8bb00dc8400e119ef0b61556"
+    },
+    {
+      "path": "tables/P2_fallback_contamination.csv",
+      "bytes": 30508,
+      "sha256": "2191e0ee9bbfe6d19f752a88ab10e9d5eb5d0a2804bba5d47ae7bb7430cae2dd"
+    },
+    {
+      "path": "tables/P3_localisation_index.csv",
+      "bytes": 31692,
+      "sha256": "9b9b5ea1bde8c7b2963ec2dc286cc0443ba9216a57f1189e0ecfafa8a1ce7f74"
+    },
+    {
+      "path": "tables/P4_arm_populations.csv",
+      "bytes": 2630,
+      "sha256": "bcd507a2f23b48d43ae66f544fe0ccc9994ba4e4b7333e3156c481ad7be0cd10"
+    },
+    {
+      "path": "tables/P4_domain_shift_arms.csv",
+      "bytes": 3687,
+      "sha256": "db6d5e8cb3e5acc776f65f0e7fffe15f1b94aaebdabd5a10fd76415f40ed1d57"
+    },
+    {
+      "path": "tables/P5_cross_architecture.csv",
+      "bytes": 1223,
+      "sha256": "4c2831c26a84f29aa41e2d70546018ddbedf077fd7152d12c6b13499529f9552"
+    },
+    {
+      "path": "tables/P6_retention_gap.csv",
+      "bytes": 453,
+      "sha256": "397e4379f7030cf05f10afc31b550f3da879031be4ebcd25c6cec8b37715c23f"
+    },
+    {
+      "path": "tables/P7_stage_matched_contrast.csv",
+      "bytes": 572,
+      "sha256": "51dd09af15c42ccac407c6cf7472a8ed1329caa560e47d65113ee1a269d6c4b2"
+    },
+    {
+      "path": "tables/P8_holdout_retention.csv",
+      "bytes": 1656,
+      "sha256": "23ab6bc71e2dfb814a4a17eb9c16f95beb5d2839947251f9fffab4214e68aa96"
+    },
+    {
+      "path": "tables/P8_holdout_retention_meta.json",
+      "bytes": 1948,
+      "sha256": "db6a75145e3c11773c4ae8d34dd9659542d2d97011b2db493382e86abde63a45"
     },
     {
       "path": "tables/T10_class_stage_matrix.csv",
@@ -1252,11 +1392,6 @@
       "sha256": "45ac7d76398e5303cae1ac2c84545233492f4f3cd782c346afe7af7140e027ef"
     },
     {
-      "path": "USAGE.txt",
-      "bytes": 5567,
-      "sha256": "633556a476c2210d82962f996e0337c54568499018fd6b72afa730702dd2ed1a"
-    },
-    {
       "path": "work/tm_yolo/boot/per_set__e60__last__per_set__cam1_bottom45__test.json",
       "bytes": 686,
       "sha256": "84a1f3749c6cb8b494f957343f989467ac2cd50bd457d9022d95ae00a5f589f7"
@@ -1297,6 +1432,86 @@
       "sha256": "47deff004f11817c0bca21bc0a625b5c49d5e87cd3196a9a4d17b0a8ac8f4986"
     },
     {
+      "path": "work/tm_yolo/boot/stage_holdout__e60__last__stage_holdout__cam1_bottom45__test.json",
+      "bytes": 711,
+      "sha256": "55daf89e472b313dd87e7f64b9b0f7b268e16fe9d251af8744752c16a3d4e3d8"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout__e60__last__stage_holdout__cam1_bottom45__test.npz",
+      "bytes": 947899,
+      "sha256": "773f2f097557cb507945ca12709c649ec7037e54f772f169128f1aa63cc4598c"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout__e60__last__stage_holdout__cam2_horizontal90__test.json",
+      "bytes": 719,
+      "sha256": "be247c387e2195cfe0c213c456a139af60e562baf0fd92eccf3dc9b32814b836"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout__e60__last__stage_holdout__cam2_horizontal90__test.npz",
+      "bytes": 832373,
+      "sha256": "cd7058d147a8fd1f122caf288179c96512f2e94b6dd5269883079ad6d1289651"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout__e60__last__stage_holdout__cam3_tilttop135__test.json",
+      "bytes": 715,
+      "sha256": "295326ada01530dfe3b4a12260a5e6e7d54303e91443aab24e24521b3ce09230"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout__e60__last__stage_holdout__cam3_tilttop135__test.npz",
+      "bytes": 1409647,
+      "sha256": "8b5d7bda09521548a2fa04942d3635dfde990bb2a2e201d62e2f5cc17ac9ab4b"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout__e60__last__stage_holdout__cam4_vertical180__test.json",
+      "bytes": 717,
+      "sha256": "860e21e2dc60da2b70def0710bc3c670a136f13aaf3ba02fdf94f390d3ae3274"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout__e60__last__stage_holdout__cam4_vertical180__test.npz",
+      "bytes": 1374044,
+      "sha256": "1742992be07e9ae178e2abec95bde4cb59ff4d61bf0b862acbef384e089fb84f"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout_rev__e60__last__stage_holdout_rev__cam1_bottom45__test.json",
+      "bytes": 728,
+      "sha256": "179e88a2a0c4c4a5c94b2dcff6cb622e9bcd9f0623cadca6bbfd1fe1332929d6"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout_rev__e60__last__stage_holdout_rev__cam1_bottom45__test.npz",
+      "bytes": 789339,
+      "sha256": "7462edc6d6309ad7f2d31f9f26f2ef16a741b6b3bcc0d6592a8d047f458d0ced"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout_rev__e60__last__stage_holdout_rev__cam2_horizontal90__test.json",
+      "bytes": 735,
+      "sha256": "479b503c9031f40c0679e5386e363e1cdfa670b349264d63c699e58c7e045b05"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout_rev__e60__last__stage_holdout_rev__cam2_horizontal90__test.npz",
+      "bytes": 296433,
+      "sha256": "1bcdd5e646b2a376bf34b79f50d852cbfaabc2e0b139eb96c9ac069bcb063187"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout_rev__e60__last__stage_holdout_rev__cam3_tilttop135__test.json",
+      "bytes": 731,
+      "sha256": "a52c23618a2e89b5120155461d2bc3ddec53910962b74c5b95d99c3015738fab"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout_rev__e60__last__stage_holdout_rev__cam3_tilttop135__test.npz",
+      "bytes": 455907,
+      "sha256": "097188491f5215cc2724ea0ed24e94b9652bd82114bcec2dfb282f535b4c0036"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout_rev__e60__last__stage_holdout_rev__cam4_vertical180__test.json",
+      "bytes": 733,
+      "sha256": "167344e17a55e713a71cce8e070ca72225ef56b109d3728988119c1d5b34b3f1"
+    },
+    {
+      "path": "work/tm_yolo/boot/stage_holdout_rev__e60__last__stage_holdout_rev__cam4_vertical180__test.npz",
+      "bytes": 448955,
+      "sha256": "e316c1c75e8ea0e5f0ee71833d7ac2126d7eb0b9b5a7675072e784ce1239021e"
+    },
+    {
       "path": "work/tm_yolo/classes.txt",
       "bytes": 84,
       "sha256": "80bb4b829dfaa0e29a9dcfd19ec51b1200b96f357502c6fc352447b704acd17b"
@@ -1315,6 +1530,56 @@
       "path": "work/tm_yolo/paired/paired_subset__cam2__592.txt",
       "bytes": 43366,
       "sha256": "cea1bb256857e0a98c747683d19384a36d9a47b802b4c573792e29e8b2ce99f6"
+    },
+    {
+      "path": "work/tm_yolo/runs/per_plant/per_plant__yolo11n__img640__e200__b16__off_n640/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 4938,
+      "sha256": "9c4173490c708ee0eb97cf41823fc3ae78ff0d029b1a82976e1f85ca4dc9af6d"
+    },
+    {
+      "path": "work/tm_yolo/runs/per_plant/per_plant__yolo11s__img800__e60__b16__b1/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 17537,
+      "sha256": "c7c9db334bd59de4cd66b099d29b8c4640c34c17ae17575c6c290eddaadec460"
+    },
+    {
+      "path": "work/tm_yolo/runs/per_set/per_set__yolo11s__img800__e60__b16__b1/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 17426,
+      "sha256": "9eadce19fbad7f1b9221e73d9e0471dd2437d2a618aef5d1428cd5242e905652"
+    },
+    {
+      "path": "work/tm_yolo/runs/random_img/random_img__yolo11n__img640__e200__b16__off_n640/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 4454,
+      "sha256": "deed1b01432424718b056c1dbe6a3c888a2e65a94d75c6c41dd83c21393a8179"
+    },
+    {
+      "path": "work/tm_yolo/runs/random_img/random_img__yolo11s__img800__e60__b16__b1/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 16983,
+      "sha256": "c412532b6a667f5c35e77baa0e9fce1c3de82d337aa3dc25a7df6ae51b8034db"
+    },
+    {
+      "path": "work/tm_yolo/runs/stage_holdout/stage_holdout__yolo11s__img800__e60__b16__b1/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 1156,
+      "sha256": "db814697cfc4d09afac95fbdb06a4dc8351d8b9e03abfe26779550db5abfbe1a"
+    },
+    {
+      "path": "work/tm_yolo/runs/stage_holdout_rev/stage_holdout_rev__yolo11s__img800__e60__b16__rev/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 840,
+      "sha256": "31c6dccfed920ecb60417dd00f341180eb023d36ddd757f7465459b26446c82d"
+    },
+    {
+      "path": "work/tm_yolo/runs/stage_strat/stage_strat__yolo11s__img800__e60__b16__b1/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 4086,
+      "sha256": "084d550bcb50a515586d83b3484028eab1ffe9d045c3b9b72b078206555b6048"
+    },
+    {
+      "path": "work/tm_yolo/runs/temporal_fwd/temporal_fwd__yolo11s__img800__e60__b16__b1/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 1957,
+      "sha256": "33e5195f209271c69e9a4a8508aec98702fd169367f6d7fae8dd97ffd1dbe5ad"
+    },
+    {
+      "path": "work/tm_yolo/runs/temporal_rev/temporal_rev__yolo11s__img800__e60__b16__b1/eval_bbch_bucket__last_perclass2.json",
+      "bytes": 4344,
+      "sha256": "85949d38776c46b5d937a93b504cdb9f532d33ba8d3adb53e2d5212b4ecc5c20"
     },
     {
       "path": "work/tm_yolo/splits/per_plant.csv",
@@ -1374,10 +1639,29 @@
       "T10_class_stage_matrix_domains.csv": 147,
       "T12_band_naming.csv": 10
     },
-    "stage_view_500_draw_independent_zip_replication": true
+    "stage_view_500_draw_independent_zip_replication": true,
+    "python_scripts_bundled": 16,
+    "shell_helpers_bundled": 1,
+    "all_bundled_python_compiles": true,
+    "shell_helpers_parse": "bash -n passed",
+    "vector_figures_bundled": 6,
+    "held_out_prediction_archives": 8,
+    "held_out_prediction_bytes": 6554597,
+    "prediction_archives_total": 12,
+    "support_and_holdout_scripts_run_from_a_checkout": true,
+    "result_table_reproduction": "running scripts/support_analysis.py and scripts/holdout_domain_analysis.py from a fresh checkout regenerates P1-P8 (and the P8 sidecar) with identical sha256 digests",
+    "decomposition_identity_max_abs_residual": 2.22e-16,
+    "decomposition_contrasts_verified": 384,
+    "holdout_bootstrap_seed": 20261202,
+    "holdout_bootstrap_valid_draws": [
+      500
+    ],
+    "offline_ap_reuses_library_routine": true
   },
   "limitations": [
-    "No images, per-image labels, detector weights, historical run trees or whole-run table aggregation script are bundled.",
+    "Detector weights, source images and per-image labels are not bundled; the run directories carry only the bucket-level group-scalar records that the scalar-fill audit reads, so per-run CSVs, curves and args are still absent.",
+    "Detector weights, source images and per-image labels are not bundled; the run directories carry only the bucket-level group-scalar records that the scalar-fill audit reads, so per-run CSVs, curves and args are still absent.",
+    "Detector weights, source images and per-image labels are not bundled; the run directories carry only the bucket-level group-scalar records that the scalar-fill audit reads, so per-run CSVs, curves and args are still absent.",
     "Code licensing requires author confirmation before public redistribution.",
     "Environment pins are observed direct versions; clean installation and GPU retraining were not tested.",
     "The independent T11 upstream audit requires samples.json; it was not rerun against the source dataset."
@@ -1386,5 +1670,117 @@
   "funding": [
     "Natural Science Foundation of Hubei Province (2026AFB666)",
     "Joint Fund for Innovation and Development of Natural Science Foundation of Hubei Province (Xiaogan Innovation and Development Joint Fund Key Project, 2026AFC0666)"
-  ]
+  ],
+  "release_revision": {
+    "date": "2026-12-02",
+    "adds": [
+      "scripts/support_analysis.py",
+      "scripts/holdout_domain_analysis.py",
+      "scripts/make_figures.py",
+      "scripts/run_holdout_dumps.sh",
+      "scripts/tm_boot.py",
+      "tables/P1_decomposition.csv .. tables/P8_holdout_retention_meta.json",
+      "figs/fig1..fig6 vector PDFs",
+      "held-out developmental-stage prediction archives (4 cameras x 2 arms) with their JSON sidecars",
+      "bucket-level group-scalar evaluation JSONs for the 10 bundled runs"
+    ],
+    "updates": [
+      "README.md",
+      "USAGE.txt",
+      "release_metadata.json"
+    ],
+    "unchanged": [
+      "every archived T-table value",
+      "the 11 original scripts (tm_boot.py is added, not edited)"
+    ]
+  },
+  "support_analyses": {
+    "P1_decomposition.csv": {
+      "script": "scripts/support_analysis.py",
+      "inputs": [
+        "tables/T10_class_stage_matrix.csv"
+      ],
+      "content": "exact three-term split of every macro-average contrast into shared-performance, entry-composition and exit-composition terms",
+      "rows": 384,
+      "identity_check": "residual column is |reconstruction - observed delta|"
+    },
+    "P2_fallback_contamination.csv": {
+      "script": "scripts/support_analysis.py",
+      "inputs": [
+        "tables/T10_class_stage_matrix.csv",
+        "work/tm_yolo/runs/<protocol>/<run>/eval_bbch_bucket__last_perclass2.json"
+      ],
+      "content": "naive subset mean over the library's maps[] array versus the support-aware mean over classes with ground truth",
+      "rows": 288,
+      "note": "error column reads 'fabricated' when the support-aware mean is undefined, i.e. the reported figure is pure scalar fill"
+    },
+    "P3_localisation_index.csv": {
+      "script": "scripts/support_analysis.py",
+      "content": "L = 1 - AP50-95/AP50 per class, camera, stage bucket and arm"
+    },
+    "P4_arm_populations.csv": {
+      "script": "scripts/support_analysis.py",
+      "inputs": [
+        "work/tm_yolo/splits/<protocol>.csv"
+      ],
+      "content": "train/test image, plant, image-set and observed-stage populations per arm"
+    },
+    "P4_domain_shift_arms.csv": {
+      "script": "scripts/support_analysis.py",
+      "content": "fixed-class (leaf, whole plant) estimates for the five extra arms"
+    },
+    "P5_cross_architecture.csv": {
+      "script": "scripts/support_analysis.py",
+      "content": "yolo11s versus yolo11n fixed-class profiles"
+    },
+    "P6_retention_gap.csv": {
+      "script": "scripts/support_analysis.py",
+      "inputs": [
+        "tables/T18_matched_view_intervals.csv"
+      ],
+      "content": "permissive minus strict retention gap with both intervals"
+    },
+    "P7_stage_matched_contrast.csv": {
+      "script": "scripts/holdout_domain_analysis.py",
+      "inputs": [
+        "work/tm_yolo/boot/",
+        "work/tm_yolo/splits/",
+        "work/tm_yolo/index.csv"
+      ],
+      "content": "held-out-stage arm versus per_set restricted to the same observed stage codes, so both sides share one class set",
+      "values": {
+        "stage_holdout": {
+          "matched_code_window": "81-89",
+          "per_set_AP50": 0.930572,
+          "arm_AP50": 0.918516,
+          "delta_AP50": -0.012057
+        },
+        "stage_holdout_rev": {
+          "matched_code_window": "13-14",
+          "per_set_AP50": 0.976869,
+          "arm_AP50": 0.720874,
+          "delta_AP50": -0.255995
+        }
+      }
+    },
+    "P8_holdout_retention.csv": {
+      "script": "scripts/holdout_domain_analysis.py",
+      "content": "camera retention under held-out developmental stages with paired plant-cluster bootstrap intervals",
+      "seed": 20261202,
+      "draws_per_cell": 500,
+      "distinct_n_valid": [
+        500
+      ],
+      "invalid_draws_imputed": 0,
+      "plant_clusters": {
+        "stage_holdout": 63,
+        "stage_holdout_rev": 43
+      },
+      "images_per_camera": {
+        "stage_holdout": 1620,
+        "stage_holdout_rev": 1620
+      }
+    }
+  },
+  "files_scope": "Complete blob listing of the release. release_metadata.json is the only file without a digest, because it cannot contain its own."
 }

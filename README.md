@@ -13,12 +13,26 @@ acquisition event. Uncertainty is estimated by resampling whole plants.
 
 * `scripts/` — class-support and stage matrices, developmental band naming,
   BBCH coverage audit, drift statistics, export, training, evaluation, paired
-  comparison, prediction collection and the matched stage/view analysis.
+  comparison, prediction collection and the matched stage/view analysis; plus
+  `support_analysis.py` (macro-average decomposition, scalar-fill
+  contamination, localisation index), `holdout_domain_analysis.py` (held-out
+  developmental-stage contrasts with paired plant bootstrap) and
+  `make_figures.py` (vector figures drawn from the tables). The offline average
+  precision routine they share is `tm_boot.py`, and `run_holdout_dumps.sh`
+  records the per-camera dump commands for the held-out-stage arms.
 * `tables/` — archived result tables (T3, T4, T5, T6, T10, T11, T12, T16, T17,
-  T18) as used in the study.
+  T18) as used in the study, and the derived `P1`-`P8` tables that carry the
+  decomposition, contamination, localisation, domain-shift and retention
+  estimates.
 * `work/tm_yolo/` — class list, image index, split membership lists, the
   paired image lists and the archived prediction statistics (`.json` and
-  `.npz`) for the same 1,612 image sets at each of the four cameras.
+  `.npz`) for the same 1,612 image sets at each of the four cameras, plus the
+  per-image arrays for both held-out-stage arms (1,620 test images per camera).
+* `work/tm_yolo/runs/` — the per-bucket evaluation records that state, for each
+  camera and developmental bucket, which classes had ground truth and what the
+  library reported as the group scalar mean average. These are the raw
+  evidence for the scalar-fill result.
+* `figs/` — the six figures as vector PDF, drawn by `make_figures.py`.
 * `USAGE.txt` — command-by-command notes, expected outputs and interpretation
   limits. Read it before rerunning anything.
 * `release_metadata.json` — authors, funding, upstream DOIs, recorded
@@ -83,6 +97,49 @@ python scripts/tm_bbch_gap.py
 
 This reads `samples.json` directly instead of trusting the exported index, and
 no image inference is involved.
+
+## Support-aware analyses: decomposition, scalar fill, held-out domains
+
+These run from the archived material alone — no images, no checkpoints, no
+inference. `support_analysis.py` needs NumPy only and `make_figures.py` needs
+Matplotlib; `holdout_domain_analysis.py` calls the same library
+average-precision routine that produced the archived scores, so that no second
+implementation of AP enters the chain, and for that it needs the recorded
+ultralytics version importable. They read `tables/` and `work/tm_yolo/` and
+write the `P`-tables into `tables/`; set `TOMATOMAP_OUT_TABLES` to write them
+somewhere else instead.
+
+```
+python scripts/support_analysis.py
+python scripts/holdout_domain_analysis.py
+python scripts/make_figures.py
+```
+
+`support_analysis.py` writes four groups of results. `P1` gives, for every
+macro-average contrast used in the study and for both support thresholds, the
+exact split of the difference into a shared-class performance term, an entry
+term and an exit term; the `residual` column is a numerical check on the
+identity rather than an uncertainty. `P2` computes, for each requested class
+subset and developmental bucket, what filling the unannotated classes with the
+group scalar contributes, and `absent_classes_filled` names the classes that
+were filled — including the buckets where the resulting subset score has no
+support at all. `P3` is the localisation index `1 - AP50-95/AP50` per class,
+camera and bucket. `P4` to `P6` carry the arm populations, the fixed-class
+estimates for the domain-shift arms, the cross-architecture check and the
+permissive-versus-strict retention gap.
+
+`holdout_domain_analysis.py` recomputes average precision from the stored
+per-image arrays using the same routine as every other number in this release
+(`tm_boot.ap7`), restricted to the developmental codes each arm actually
+observed, and resamples whole plants with 500 paired draws under the recorded
+seed. `P7` is the stage-matched contrast against the same codes in the
+stage-overlapping design; `P8` and its `_meta.json` are the held-out retentions,
+their intervals, the seed and the valid-draw counts. Expect roughly ten minutes.
+
+`scripts/run_holdout_dumps.sh` records how the eight held-out-arm arrays were
+produced. Re-running it needs the upstream archive and the trained checkpoints,
+and it writes only under `work/tm_yolo/boot/`; the published numbers do not
+depend on it.
 
 ## Rebuilding labels, splits and runs
 
