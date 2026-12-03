@@ -48,14 +48,22 @@ photographic rights; consult the upstream record for image licensing.
 ## Upstream data
 
 * Data descriptor: <https://doi.org/10.1038/s41597-026-06926-9>
-* Dataset: <https://doi.org/10.5447/ipk/2025/14> (CC BY 4.0)
+* Deposited archive: <https://doi.org/10.5447/ipk/2025/14> (CC BY 4.0)
+* Copy used here: <https://huggingface.co/datasets/Voxel51/tomato-map>, a
+  FiftyOne-format re-release of that deposit (CC BY 4.0). This is the copy whose
+  `samples.json` carries the plant, acquisition-set, pose and capture-time
+  identifiers, and revision `c653708` (30 October 2026) is the state the
+  archived tables were built from. Its label files store boxes as top-left
+  corners with width and height, while the deposited archive stores normalised
+  centres with width and height; the exported labels in this repository use the
+  centre form.
 
-Extract the upstream release so that `samples.json` and its image paths stay
-intact, then point the package at it either by placing it in `data/TomatoMAP`
-or by setting `TOMATOMAP_DATA_ROOT` in your shell. The independent developmental
-coverage audit needs that file; every other analysis in the first section below
-runs from the archived material in this repository. The upstream input is only
-read; generated material goes to `work/tm_yolo`.
+Point the package at the re-release either by placing it in `data/TomatoMAP` or
+by setting `TOMATOMAP_DATA_ROOT` in your shell, keeping `samples.json` and its
+image paths intact. The independent developmental coverage audit needs that
+file; every other analysis in the first section below runs from the archived
+material in this repository. The upstream input is only read; generated material
+goes to `work/tm_yolo`.
 
 ## Environment
 

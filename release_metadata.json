@@ -21,6 +21,15 @@
   "upstream": {
     "descriptor_doi": "10.1038/s41597-026-06926-9",
     "dataset_doi": "10.5447/ipk/2025/14",
+    "deposited_as": "Collection, e!DAL - Plant Genomics and Phenomics Research Data Repository (PGP), IPK Gatersleben, Seeland (2025)",
+    "analysed_copy": {
+      "name": "Voxel51/tomato-map",
+      "url": "https://huggingface.co/datasets/Voxel51/tomato-map",
+      "revision": "c6537080eb0f20b8be6795fb86c5e079731ee6e4",
+      "revision_date": "2026-10-30",
+      "why": "this is the copy carrying samples.json, from which the plant, acquisition-set, pose and capture-time identifiers are read",
+      "box_convention": "top-left corner with width and height; the deposited archive uses normalised centre with width and height, so exported labels here are in centre form"
+    },
     "data_license": "CC BY 4.0",
     "data_license_url": "https://creativecommons.org/licenses/by/4.0/",
     "rights_scope": "Upstream data attribution only. Source photographs are not included; no additional photographic or third-party permissions are granted."
@@ -58,14 +67,6 @@
     "Unavailable run-directory fields are omitted from prediction metadata. Archived paired image lists contain package-relative paths.",
     "Descriptions, runtime messages and support notes are English; internal task/lab-log references are excluded.",
     "Class order, protocol algorithms and AP formulas are retained. Full-view overlap is descriptive; cam2 alone enters training and validation.",
-    "Held-out-stage dump sidecars dropped in this revision omit run_dir and rewrite the image-list path to package-relative form, matching the archived per_set sidecars; no numerical field was altered.",
-    "P1 sums each class set in sorted order. Set iteration order otherwise depends on PYTHONHASHSEED, which changes float summation order and therefore the residual column. With sorted summation the archived maximum residual is 2.220e-16 over 384 contrasts and is identical under PYTHONHASHSEED 0, 1 and 12345.",
-    "Bootstrap resamples that leave a fixed class without ground truth are counted invalid and excluded from the percentiles; they are never imputed. All 500 draws per cell are valid in both held-out arms.",
-    "Figures are produced by scripts/make_figures.py from the bundled tables only; they rebuild without the upstream dataset, so the vector PDFs here are illustrative of the bundled numbers rather than an independent result.",
-    "Held-out-stage dump sidecars dropped in this revision omit run_dir and rewrite the image-list path to package-relative form, matching the archived per_set sidecars; no numerical field was altered.",
-    "P1 sums each class set in sorted order. Set iteration order otherwise depends on PYTHONHASHSEED, which changes float summation order and therefore the residual column. With sorted summation the archived maximum residual is 2.220e-16 over 384 contrasts and is identical under PYTHONHASHSEED 0, 1 and 12345.",
-    "Bootstrap resamples that leave a fixed class without ground truth are counted invalid and excluded from the percentiles; they are never imputed. All 500 draws per cell are valid in both held-out arms.",
-    "Figures are produced by scripts/make_figures.py from the bundled tables only; they rebuild without the upstream dataset, so the vector PDFs here are illustrative of the bundled numbers rather than an independent result.",
     "Held-out-stage dump sidecars dropped in this revision omit run_dir and rewrite the image-list path to package-relative form, matching the archived per_set sidecars; no numerical field was altered.",
     "P1 sums each class set in sorted order. Set iteration order otherwise depends on PYTHONHASHSEED, which changes float summation order and therefore the residual column. With sorted summation the archived maximum residual is 2.220e-16 over 384 contrasts and is identical under PYTHONHASHSEED 0, 1 and 12345.",
     "Bootstrap resamples that leave a fixed class without ground truth are counted invalid and excluded from the percentiles; they are never imputed. All 500 draws per cell are valid in both held-out arms.",
@@ -1138,13 +1139,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 9998,
-      "sha256": "c344302fec6ff25636755acccc50c277e2d841bc5363307fef71671ac0da756a"
+      "bytes": 10533,
+      "sha256": "4dc737cdebe6cbc593dee101e8f71096b17250698e937882df0935c0bbbc04d8"
     },
     {
       "path": "USAGE.txt",
-      "bytes": 8130,
-      "sha256": "fb535cae93beac68506302bc77e12436082c6715948152c6cde219fd9cf4f4be"
+      "bytes": 8588,
+      "sha256": "08ffdbd2b341accd52bf99b6aced7ebab757ad72be4646d682f09c72e3d788ff"
     },
     {
       "path": "config.json",
@@ -1659,8 +1660,6 @@
     "offline_ap_reuses_library_routine": true
   },
   "limitations": [
-    "Detector weights, source images and per-image labels are not bundled; the run directories carry only the bucket-level group-scalar records that the scalar-fill audit reads, so per-run CSVs, curves and args are still absent.",
-    "Detector weights, source images and per-image labels are not bundled; the run directories carry only the bucket-level group-scalar records that the scalar-fill audit reads, so per-run CSVs, curves and args are still absent.",
     "Detector weights, source images and per-image labels are not bundled; the run directories carry only the bucket-level group-scalar records that the scalar-fill audit reads, so per-run CSVs, curves and args are still absent.",
     "Code licensing requires author confirmation before public redistribution.",
     "Environment pins are observed direct versions; clean installation and GPU retraining were not tested.",

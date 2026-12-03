@@ -22,8 +22,10 @@ Zero-GT classes have no observed AP; legacy scalar fillers are not measurements.
 
 UPSTREAM COVERAGE AUDIT
 The independent T11 audit reads upstream samples.json rather than relying on the
-exported index. Extract upstream data with samples.json and its image paths intact
-into data/TomatoMAP, or set TOMATOMAP_DATA_ROOT to that input directory in your shell:
+exported index. That file is part of the FiftyOne-format re-release of the deposit
+(https://huggingface.co/datasets/Voxel51/tomato-map, CC BY 4.0), not of the e!DAL
+archive layout. Place it with samples.json and its image paths intact in
+data/TomatoMAP, or set TOMATOMAP_DATA_ROOT to that input directory in your shell:
   python scripts/tm_bbch_gap.py
 This does not require image inference. The archived T11 CSVs remain available if
 samples.json has not been obtained. Modified tomato BBCH defines 67 SI Table S1
@@ -68,7 +70,11 @@ These are protocol comparisons, not causal leakage-channel decompositions. Fix
 class sets and check support before comparing group AP; report observed code gaps
 rather than interpreting decade-bin names literally.
 Source: https://doi.org/10.1038/s41597-026-06926-9
-Data: https://doi.org/10.5447/ipk/2025/14 (upstream data license: CC BY 4.0).
+Data: https://doi.org/10.5447/ipk/2025/14, deposited under CC BY 4.0. The copy this
+package was built from is its FiftyOne-format re-release,
+https://huggingface.co/datasets/Voxel51/tomato-map (revision c653708), also CC BY 4.0;
+it stores boxes as top-left corners with width and height, while the deposited labels
+store normalised centres, so exported labels here use the centre form.
 No source photographs are redistributed; this package grants no new photo rights.
 Consult upstream attribution, photographic rights and third-party terms separately.
 Code copyright is retained by Lifen Tu and Qi Peng. No software licence has
